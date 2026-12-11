@@ -1,0 +1,318 @@
+nohup: ignoring input
+[LOG] beacon log: /home/mohd-hp/ps5-research/repo/exploit/host/logs/beacons_20261211_115826.log
+[DNS] on 192.168.1.12:53 -> 192.168.1.12
+[DNS]   manual.playstation.net -> 192.168.1.12
+[DNS]   manuals.playstation.net -> 192.168.1.12
+[DNS]   ps5.np.playstation.net -> 192.168.1.12
+[DNS]   *.update.playstation.net -> 0.0.0.0
+[DNS]   *.updates.playstation.net -> 0.0.0.0
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+
+============================================================
+  PS5 Exploit Server (LOCAL LAN ONLY)
+  https://192.168.1.12:443/document/en/ps5/
+  Set PS5 DNS to 192.168.1.12, then open User's Guide
+============================================================
+
+[LOG] durable history: /home/mohd-hp/ps5-research/repo/exploit/host/logs/history/events.jsonl
+[LOG] code snapshot: {"main.js": "1bde822631fd9234", "core.js": "fa66e8bba994c40b", "impl.js": "a24911f1172f0a49", "arw.js": "acd6cc65d75ed3dc", "payload.js": "32ba1bca1af84233", "boot.js": "2a06fd8d0476c627", "rop.js": "a1b9ba40672aab1e", "call.js": "f59702f23c33c593", "arena.js": "6b891f117134e2b0", "userland.js": "fbe2a0b824b9527f", "kernel.js": "cf01af29a0dae0f4", "offsets_14.00.js": "ae98c8418c46cc75", "calibration_14.00.js": "ea23b7bfdd224226", "offsets_14.10.js": "8526eafe142e3d9e", "calibration_14.10.js": "9df8661d5db63b1f"}
+[LOG] 192.168.1.12 GET /document/en/ps5/ 200
+[LOG] 192.168.1.12 GET /document/en/ps5/fp.html 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/fp.html 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/fingerprint.html 200
+[BEACON] [12:00:05] FP-alqjlu-UA%3DMozilla%2F5.0%20(PlayStation%3B%20PlayStation%205%2F14.40)%20AppleWebKit%2F605.1.15%20(KHTML%2C%20like%20Gecko)%20Version%2F17.0%20Safari%2F605.1.15 
+[BEACON] [12:00:05] FP-alqjlu-WEBKIT%3D605.1.15 
+[BEACON] [12:00:06] FP-alqjlu-VERSION%3D17.0 
+[BEACON] [12:00:06] FP-alqjlu-SAFARI%3D605.1.15 
+[BEACON] [12:00:06] FP-alqjlu-FW%3D14.40 
+[BEACON] [12:00:06] FP-alqjlu-PLATFORM%3DPlayStation%205 
+[BEACON] [12:00:06] FP-alqjlu-CORES%3D4 
+[BEACON] [12:00:06] FP-alqjlu-SCREEN%3D1920x1080%401 
+[BEACON] [12:00:06] FP-alqjlu-FONTFACE%3Dfunction 
+[BEACON] [12:00:06] FP-alqjlu-FONTSET%3Dtrue 
+[BEACON] [12:00:06] FP-alqjlu-WASM%3Dundefined 
+[BEACON] [12:00:06] FP-alqjlu-SAB%3Dundefined 
+[BEACON] [12:00:06] FP-alqjlu-OFFSCREEN%3Dundefined 
+[BEACON] [12:00:06] FP-alqjlu-WORKER%3Dfunction 
+[BEACON] [12:00:06] FP-alqjlu-BIGINT%3Dfunction 
+[BEACON] [12:00:06] FP-alqjlu-PROMISE%3Dfunction 
+[BEACON] [12:00:06] FP-alqjlu-FACE_FAMILY%3Dfp0000 
+[BEACON] [12:00:06] FP-alqjlu-FACE_STATUS%3Dunloaded 
+[BEACON] [12:00:06] FP-alqjlu-FACE_LOADED%3Dobject 
+[BEACON] [12:00:06] FP-alqjlu-FACE_LOAD%3Dfunction 
+[BEACON] [12:00:06] FP-alqjlu-DONE%3D1 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/p563.html 200
+[BEACON] [12:01:37] P563-SETUP?t=1796979697008 
+[BEACON] [12:01:37] P563-LOAD-CALLED?t=1796979697040 
+[BEACON] [12:01:37] P563-RESOLVED?t=1796979697078 
+[BEACON] [12:01:37] P563-ALL-CLEAN-104?t=1796979697145 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/p563.html 200
+[BEACON] [12:04:03] P563-SETUP?t=1796979843254 
+[BEACON] [12:04:03] P563-LOAD-CALLED?t=1796979843291 
+[BEACON] [12:04:03] P563-RESOLVED?t=1796979843328 
+[BEACON] [12:04:03] P563-ALL-CLEAN-104?t=1796979843394 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/p563i.html 200
+[BEACON] [12:04:18] P563I-BOOT 
+[BEACON] [12:04:18] P563I-FONT-LOCAL%3D0 
+[BEACON] [12:04:18] P563I-SETUP 
+[BEACON] [12:04:18] P563I-GETTER-FIRED-1 
+[BEACON] [12:04:18] P563I-STYLE%3D1 
+[BEACON] [12:04:18] P563I-DELETE%3D1 
+[BEACON] [12:04:18] P563I-SET-SIZE%3D1 
+[BEACON] [12:04:18] P563I-BUFFERS%3D104 
+[BEACON] [12:04:18] P563I-RESOLVED 
+[BEACON] [12:04:19] P563I-CLEAN-104 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/src/poc/font.otf 200
+[LOG] 192.168.1.12 GET /document/en/ps5/src/poc/fontload.html 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/fontload.html 200
+[BEACON] [12:06:58] U0-BOOT 
+[BEACON] [12:06:58] U0-FONTSSTATUS%3Dloaded 
+[BEACON] [12:06:58] U0-CACHE-locArial%3Dloaded%3Aloaded 
+[BEACON] [12:06:58] U0-CACHE-locHelvetica%3Dloaded%3Aloaded 
+[BEACON] [12:06:58] U0-CACHE-locHelvNeue%3Dfail%3ANetworkError 
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/font.otf?base 200
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/font-missing.otf?x 404
+[BEACON] [12:06:58] U0-CACHE-urlOtf%3Dloaded%3Aloaded 
+[BEACON] [12:06:58] U0-CACHE-urlBogus%3Dfail%3ANetworkError 
+[BEACON] [12:06:59] U1-0-START 
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/font.otf?p0 200
+[BEACON] [12:06:59] U1-0-GETTER 
+[BEACON] [12:06:59] U1-0-DEL-0 
+[BEACON] [12:06:59] U1-0-BUF-104 
+[BEACON] [12:07:00] U1-0-CLEAN-104 
+[BEACON] [12:07:00] U1-0-CLEAN-104 
+[BEACON] [12:07:01] U1-1-START 
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/font.otf?p1 200
+[BEACON] [12:07:01] U1-1-GETTER 
+[BEACON] [12:07:01] U1-1-DEL-0 
+[BEACON] [12:07:01] U1-1-BUF-104 
+[BEACON] [12:07:01] U1-1-RESOLVED 
+[BEACON] [12:07:01] U1-1-CLEAN-104 
+[BEACON] [12:07:02] U1-1-CLEAN-104 
+[BEACON] [12:07:02] U1-2-START 
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/font.otf?p2 200
+[BEACON] [12:07:02] U1-2-GETTER 
+[BEACON] [12:07:02] U1-2-DEL-0 
+[BEACON] [12:07:02] U1-2-BUF-104 
+[BEACON] [12:07:02] U1-2-RESOLVED 
+[BEACON] [12:07:03] U1-2-CLEAN-104 
+[BEACON] [12:07:03] U1-2-CLEAN-104 
+[BEACON] [12:07:05] U0-DONE 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/p590.html 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/fontload.html 200
+[BEACON] [12:10:35] U0-BOOT 
+[BEACON] [12:10:35] U0-FONTSSTATUS%3Dloaded 
+[BEACON] [12:10:35] U0-CACHE-locArial%3Dloaded%3Aloaded 
+[BEACON] [12:10:35] U0-CACHE-locHelvetica%3Dloaded%3Aloaded 
+[BEACON] [12:10:35] U0-CACHE-locHelvNeue%3Dfail%3ANetworkError 
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/font.otf?base 200
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/font-missing.otf?x 404
+[BEACON] [12:10:35] U0-CACHE-urlOtf%3Dloaded%3Aloaded 
+[BEACON] [12:10:35] U0-CACHE-urlBogus%3Dfail%3ANetworkError 
+[BEACON] [12:10:36] U1-0-START 
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/font.otf?p0 200
+[BEACON] [12:10:36] U1-0-GETTER 
+[BEACON] [12:10:36] U1-0-DEL-0 
+[BEACON] [12:10:36] U1-0-BUF-104 
+[BEACON] [12:10:36] U1-0-RESOLVED 
+[BEACON] [12:10:36] U1-0-CLEAN-104 
+[BEACON] [12:10:37] U1-0-CLEAN-104 
+[BEACON] [12:10:37] U1-1-START 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:10:44] G 
+[BEACON] [12:10:44] F1 
+[BEACON] [12:10:44] S1-2048 
+[BEACON] [12:10:44] L1-OK 
+[BEACON] [12:10:44] AMISS 
+[BEACON] [12:10:44] UAF1-NOHIT 
+[BEACON] [12:10:44] UAF2-NOTRIG,stage=1 
+[BEACON] [12:10:46] ALIVE 
+[BEACON] [12:10:49] ALIVE2 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/p593.html 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:27] G 
+[BEACON] [12:14:27] F1 
+[BEACON] [12:14:27] S1-2048 
+[BEACON] [12:14:27] L1-OK 
+[BEACON] [12:14:27] AMISS 
+[BEACON] [12:14:27] UAF1-NOHIT 
+[BEACON] [12:14:28] UAF2-NOTRIG,stage=1 
+[BEACON] [12:14:29] ALIVE 
+[BEACON] [12:14:32] ALIVE2 
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:40] G 
+[BEACON] [12:14:40] F1 
+[BEACON] [12:14:40] S1-2048 
+[BEACON] [12:14:40] L1-OK 
+[BEACON] [12:14:41] AMISS 
+[BEACON] [12:14:41] UAF1-NOHIT 
+[BEACON] [12:14:41] UAF2-NOTRIG,stage=1 
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:41] G 
+[BEACON] [12:14:42] F1 
+[BEACON] [12:14:42] S1-2048 
+[BEACON] [12:14:42] L1-OK 
+[BEACON] [12:14:42] AMISS 
+[BEACON] [12:14:42] UAF1-NOHIT 
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:42] G 
+[BEACON] [12:14:42] F1 
+[BEACON] [12:14:42] S1-2048 
+[BEACON] [12:14:42] L1-OK 
+[BEACON] [12:14:42] AMISS 
+[BEACON] [12:14:42] UAF1-NOHIT 
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:42] G 
+[BEACON] [12:14:42] F1 
+[BEACON] [12:14:42] S1-2048 
+[BEACON] [12:14:43] L1-OK 
+[BEACON] [12:14:43] AMISS 
+[BEACON] [12:14:43] UAF1-NOHIT 
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:43] G 
+[BEACON] [12:14:43] F1 
+[BEACON] [12:14:43] S1-2048 
+[BEACON] [12:14:43] L1-OK 
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:43] AMISS 
+[BEACON] [12:14:43] UAF1-NOHIT 
+[BEACON] [12:14:43] G 
+[BEACON] [12:14:43] F1 
+[BEACON] [12:14:43] S1-2048 
+[BEACON] [12:14:43] L1-OK 
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:43] AMISS 
+[BEACON] [12:14:43] UAF1-NOHIT 
+[BEACON] [12:14:43] G 
+[BEACON] [12:14:43] F1 
+[BEACON] [12:14:44] S1-2048 
+[BEACON] [12:14:44] L1-OK 
+[LOG] 192.168.1.60 GET /document/en/ps5/p590.html 200
+[BEACON] [12:14:44] AMISS 
+[BEACON] [12:14:44] UAF1-NOHIT 
+[BEACON] [12:14:44] G 
+[BEACON] [12:14:44] F1 
+[BEACON] [12:14:44] S1-2048 
+[BEACON] [12:14:44] L1-OK 
+[BEACON] [12:14:44] AMISS 
+[BEACON] [12:14:44] UAF1-NOHIT 
+[BEACON] [12:14:44] UAF2-NOTRIG,stage=1 
+[BEACON] [12:14:46] ALIVE 
+[BEACON] [12:14:49] ALIVE2 
+[LOG] 192.168.1.12 GET /document/en/ps5/p590.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p590.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p593.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/index.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/ 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p593.html 200
+[BEACON] [12:16:54] G 
+[BEACON] [12:16:55] P1%3Are%3D1%2Cinner%3DYES%2Couter%3DYES 
+[BEACON] [12:16:55] P1%3Asame%3DSAME 
+[BEACON] [12:16:55] P1%3AFAIL-no-uaf 
+[BEACON] [12:16:55] ALIVE 
+[BEACON] [12:17:04] ALIVE2 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/src/poc/p332.html 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/p332.html 200
+[BEACON] [12:31:20] P332-BOOT 
+[BEACON] [12:31:20] P332-CONTROL-OK-25 
+[BEACON] [12:31:20] P332-VAR-plain-upper-START 
+[BEACON] [12:31:20] P332-VAR-plain-upper-OK 
+[BEACON] [12:31:20] P332-VAR-plain-full-START 
+[BEACON] [12:31:20] P332-VAR-plain-full-OK 
+[BEACON] [12:31:20] P332-VAR-plain-cap-START 
+[BEACON] [12:31:20] P332-VAR-plain-cap-OK 
+[BEACON] [12:31:20] P332-VAR-multi-upper-START 
+[BEACON] [12:31:21] P332-VAR-multi-upper-OK 
+[BEACON] [12:31:21] P332-VAR-multi-full-START 
+[BEACON] [12:31:21] P332-VAR-multi-full-OK 
+[BEACON] [12:31:21] P332-VAR-plain-upper-1opt-START 
+[BEACON] [12:31:21] P332-VAR-plain-upper-1opt-OK 
+[BEACON] [12:31:21] P332-VAR-multi-upper-1opt-START 
+[BEACON] [12:31:21] P332-VAR-multi-upper-1opt-OK 
+[BEACON] [12:31:21] P332-ALIVE 
+[BEACON] [12:31:23] P332-ALIVE2 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/p332.html 200
+[BEACON] [12:33:44] P332-BOOT 
+[BEACON] [12:33:44] P332-CONTROL-OK-25 
+[BEACON] [12:33:44] P332-VAR-plain-upper-START 
+[BEACON] [12:33:44] P332-VAR-plain-upper-OK 
+[BEACON] [12:33:44] P332-VAR-plain-full-START 
+[BEACON] [12:33:44] P332-VAR-plain-full-OK 
+[BEACON] [12:33:44] P332-VAR-plain-cap-START 
+[BEACON] [12:33:45] P332-VAR-plain-cap-OK 
+[BEACON] [12:33:45] P332-VAR-multi-upper-START 
+[BEACON] [12:33:45] P332-VAR-multi-upper-OK 
+[BEACON] [12:33:45] P332-VAR-multi-full-START 
+[BEACON] [12:33:45] P332-VAR-multi-full-OK 
+[BEACON] [12:33:45] P332-VAR-plain-upper-1opt-START 
+[BEACON] [12:33:45] P332-VAR-plain-upper-1opt-OK 
+[BEACON] [12:33:45] P332-VAR-multi-upper-1opt-START 
+[BEACON] [12:33:45] P332-VAR-multi-upper-1opt-OK 
+[BEACON] [12:33:45] P332-ALIVE 
+[BEACON] [12:33:47] P332-ALIVE2 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] fuk01.ps5.update.playstation.net blocked (update)
