@@ -19,6 +19,27 @@ failure or scientific verdicts. No console contact or Lua evaluation. See the
 [ledger guide](../findings/RESEARCH_EVIDENCE.md) for matching rules, exit codes,
 provenance limits and how this complements the existing upstream audits.
 
+## fwscan.py
+
+Read-only, standard-library firmware-artifact inspector (Python 3.10+):
+
+```bash
+python tools/fwscan.py inspect exploit/native/boot.js
+python tools/fwscan.py inspect --pup artifacts/pup14/run/PS5_1410_PS5UPDATE1.PUP.dec
+python tools/fwscan.py inventory artifacts/pup14/extracted --out before.json
+python tools/fwscan.py compare before.json after.json
+python -m unittest tools.test_fwscan -v
+```
+
+Hashes (SHA-256/SHA-1), identifies 20 formats, samples entropy, parses ELF
+headers/program headers/section names, and parses the repo's 14.10-validated
+PUP segment table only when the table validates against file size. Emits
+deterministic JSON manifests and a manifest diff for extraction-to-extraction
+comparison. It does not decrypt, does not parse SCE/SELF internals, and treats
+entropy as a heuristic — high entropy is reported as "encrypted or
+compressed", never as proof. See
+[`findings/FW_ANALYSIS_TOOLING_2026-12-12.md`](../findings/FW_ANALYSIS_TOOLING_2026-12-12.md).
+
 ## audit_p693_walk.py
 
 Offline cross-check of committed P693 walk beacons (no PS5, no probe run):

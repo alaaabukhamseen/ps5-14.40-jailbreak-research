@@ -37,6 +37,10 @@ PROBE_HTML = [
     ("phase13_webkit/p563-fontface-reclaim-leak.html", "p563.html"),
     ("phase13_webkit/p590-two-uaf-test.html", "p590.html"),
     ("phase13_webkit/p593-canvas-uaf-repro.html", "p593.html"),
+    ("phase13_webkit/p833-28905-sparse-source-rearm.html", "p833.html"),
+    ("phase13_webkit/p834-28905-dense-inmap-observer.html", "p834.html"),
+    ("phase23_info_leak/p832_apng_malformed_decoder.html", "p832.html"),
+    ("phase13_webkit/p835-readiness-gate.html", "p835.html"),
 ]
 
 INDEX = """<!doctype html>
@@ -52,7 +56,11 @@ a{color:#6cf;text-decoration:none;display:block;padding:6px 0}</style>
 <a href="src/poc/fontload.html">2d. font-load baseline (done - fonts load fine)</a>
 <a href="probes/p590.html">2e. two-UAF trigger (done - UAF1-NOHIT)</a>
 <a href="probes/p593.html">2f. Canvas UAF CVE-2026-43720 (done - patched)</a>
-<a href="src/poc/p332.html">4. bug 331938: select text-transform UAF -- RUN THIS</a>
+<a href="probes/p833.html">5. CVE-2026-28905 sparse-source re-arm -- RUN THIS</a>
+<a href="probes/p834.html">5b. CVE-2026-28905 dense-source in-map observer -- RUN THIS AFTER 5</a>
+<a href="probes/p832.html">6. malformed APNG decoder (p832) -- RUN THIS</a>
+<a href="probes/p835.html">7. readiness gate (p835) -- SCORECARD</a>
+<a href="src/poc/p332.html">4. bug 331938: select text-transform UAF (done - uninformative)</a>
 <a href="chain.html">3. chain / ARW stage (blocked)</a>
 <p>4 is the first candidate from the post-branch fix sweep.</p>
 """

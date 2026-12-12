@@ -18,6 +18,82 @@ Even if an entry point existed, **this repo is not a jailbreak on any
 firmware.** Its own audit (`findings/PROGRESS_AUDIT.md`): kernel R/W 8/10,
 *"Neither demonstrates controlled kernel corruption."*
 
+## 2026-12-12 audit — read this before citing any CVE for 14.40
+
+Five files answer "what is actually verified":
+
+- `findings/AUDIT_2026-12-12_RESEARCH_REVIEW.md` — evidence-qualified review of
+  the whole 14.40 WebKit effort, including the list of incorrect assumptions.
+- `findings/CVE_DATABASE_2026-12-12.md` + `findings/cve_database_2026-12-12.csv`
+  — **all 169** CVE IDs in the tree, each with component, category, affected and
+  fixed versions, CNA dates, official references, 14.40 applicability, evidence
+  class and outstanding question. Every record was re-fetched from the CVE.org
+  CNA API on 2026-12-12; all 169 are PUBLISHED, none fabricated.
+- `findings/EVIDENCE_VALIDATION_2026-12-12.md` — phase-2 report: the count is
+  **169, not 163** (the earlier figure is withdrawn); 30 identifiers are
+  claim-bearing, not 14; 152 of 169 remain `unknown` for 14.40 and 0 are
+  established.
+- `findings/CVE_REFERENCE_TABLE_2026-12-12.md` — the phase-1 table (14 CVEs),
+  retained as written so the two passes can be compared.
+- `findings/DIAGNOSTICS_PLAN_2026-12-12.md` — non-invasive, reproducible way to
+  collect the missing measurements (no malformed input, no UAF trigger).
+
+Headline from the audit: **no CVE has an established relevance to 14.40.** The
+UA (`605.1.15` / `Version 17.0`) is a frozen fork string, so it cannot map the
+firmware to any upstream release. Two repo statements are corrected there: the
+p593 header's "605.1.15 = vulnerable" (the console's own `same=SAME` is
+evidence of the fix — upstream's patched expected output is `inner === outer`),
+and the bottom line's "14.40 is patched, not uncalibrated" (two absent bug
+shapes do not establish a patch level).
+
+## 2026-12-12 update — CVE-2026-28905 re-arms run on 14.40 (null result)
+
+The live repo is **`/home/mohd-hp/ps5-14.40-jailbreak-research`**; the
+`/home/mohd-hp/ps5-research/repo` paths further down are from the earlier 14.40
+session and are stale.
+
+- `p833` (sparse-source re-arm): `SPARSE-CLEAN` + `SPARSE-OBJ-CLEAN`, 120 trials
+  with the OSR-exit trigger firing every time, 0 filled holes.
+- `p834` (dense-source in-map observer): `INMAP-CLEAN` with the species capture
+  verified 60/60, plus `POST-EXACT-CLEAN` and `UPSTREAM-POC-CLEAN`.
+- Beacons: `exploit/host/logs/beacons_20261212_092136.log`. Details:
+  `findings/state/14.40-WEBKIT-DELTA.md` §5.1–§5.3.
+- `p665`/`p666` are **retired as CVE oracles** (their `!== undefined` classifier
+  counted ordinary callback results as stale data).
+- **Interpretation:** null, not patched. `A-JIT` is `JIT-UNKNOWN` on the
+  console's timer, so no OSR exit is established and a clean run is
+  uninformative rather than negative.
+
+Both open items from the previous update were worked in the same session:
+
+- **JIT oracle replaced.** `A-JIT` (batch/tier-up timing) is gone from p833 and
+  p834; `A-JITRATIO` now times an optimizable loop against an identical loop
+  containing a direct `eval()`, which JSC/V8 never optimize. Workload is grown
+  until the slow sample is >=15 ms, so the ratio does not depend on the timer.
+  `>=2.0` -> `JIT-CONFIRMED`, `<=1.6` -> `JIT-OFF`, else `JIT-UNKNOWN`. Validated
+  on `node` (3.58/3.58/9.51) and `node --jitless` (1.31/1.31/1.29). Served, but
+  **not yet run on the console** — the clean p833/p834 runs above predate it.
+- **`p832` re-authored and served.** `probes/phase23_info_leak/p832_apng_malformed_decoder.html`
+  exists again (it never did in this tree), following the audited A-E design;
+  builders verified in Node against the audit's exact byte counts; served as
+  `probes/p832.html`, guide entry 6. Phase F (canvas-UAF lane) deferred — its
+  `p682` alias machinery is not in this tree.
+
+**Readiness is now a score, not an estimate.** `probes/phase13_webkit/p835-readiness-gate.html`
+(guide entry 7) emits one `GATE-STAGE` beacon per chain stage and
+`tools/readiness.py` turns those into a number: 0 entry primitive 25, 1 JIT/OSR
+10, 2 renderer read 20, 3 info leak 15, 4 module write 10, 5 kernel read 10,
+6 kernel R/W + escape 10. Only `PASS` stages score; `BLOCKED`/`UNMEASURED`
+never do. 14.40's stage 0 is already FAIL on both entry shapes (p563/p593 clean
+and p833/p834 clean), so the cap is 10/100 until a new entry primitive exists;
+14.10 scores 60/100 on the same rubric. **80% would require stages 4-6, which
+this tree has never demonstrated on any firmware** — no probe can add them.
+
+Both console runs are blocked by the console itself: `192.168.1.60` stopped
+answering ARP on 2026-12-12 (powered off or off Wi-Fi). When it is back, run
+guide entries 5, 5b and 6, then read `A-JITRATIO`/`A-JIT` for the JIT question
+and the `*-LOAD`/`*-VERDICT` lines for the APNG question.
+
 ## What was actually tested (the evidence)
 
 All in `findings/state/14.40-ATTEMPT.md`:

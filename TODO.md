@@ -3,7 +3,20 @@
 > **For all AI agents:** Pick a task, do it, then remove it from this list and commit.
 > Priority is top-to-bottom. Items marked with a star are the highest-value targets.
 
-> **Last updated:** 2026-12-05. The Lua loader kernel attack surface is **exhausted**
+> **Readiness is now scored, not estimated:** `probes/p835.html` (guide entry 7)
+> + `tools/readiness.py` compute the ladder score from beacons. 14.40's stage 0
+> is already FAIL on both entry shapes, which caps it at 10/100 until a new
+> entry primitive exists; 14.10 scores 60/100 under the same rubric. 80% is
+> therefore not reachable by adding probes — see `findings/state/14.40-WEBKIT-DELTA.md`
+> §5.4 for the weights and the four stages this tree has never demonstrated.
+>
+> **Last updated:** 2026-12-12. **CVE-2026-28905 re-arms (p833/p834) are run and
+> clean on 14.40** — a null result, because the JIT state is unmeasured on the
+> console; see `findings/state/14.40-WEBKIT-DELTA.md` §5.1-§5.2. A conclusive
+> JIT oracle (`A-JITRATIO`) is now in both probes but has not been run on the
+> console yet, and `p832` (malformed APNG) was re-authored and is served as
+> guide entry 6, also unrun.
+> The Lua loader kernel attack surface is **exhausted**
 > (zero kernel pointers across ~400 syscalls, Sony range 532-676, 32M ioctl calls;
 > `README.md` progress block: 75/100, audited 2026-11-22). **WebKit FontFace UAF is
 > the active vector**: RIP control confirmed on 14.10, arbitrary WebProcess read, KASLR
@@ -15,6 +28,14 @@
 ---
 
 ## ★★★ PRIORITY 0 — Module Write Aiming, Image-Base Discriminator & Kernel Read
+
+> **2026-12-12 audit:** before citing any CVE as relevant to 14.40, read
+> `findings/AUDIT_2026-12-12_RESEARCH_REVIEW.md` and
+> `findings/CVE_REFERENCE_TABLE_2026-12-12.md`. No CVE currently has an
+> established 14.40 mapping; the UA is a frozen fork string. Corrections to repo
+> claims are listed in the audit (§1.3, §6). The non-invasive measurement plan is
+> `findings/DIAGNOSTICS_PLAN_2026-12-12.md` — run it before making any further
+> "patched/unpatched" statement.
 
 The old framing ("WebKit info leak is the sole remaining blocker") is retired. Canvas
 UAF bidirectional R/W is confirmed (p553), FontFace reclaim disclosure is confirmed
@@ -43,6 +64,32 @@ primitive is still missing. Kernel read/write remains not demonstrated (`README.
   `findings/ISSUE_339_BASE_ANCHOR_SETTLED_2026-12-09.md`; the p817 A/B magic-read
   discriminator is overtaken (no boot needed); the raw 8-slot VT-ENTRY beacon
   ask is now confirmatory only.
+- [x] ★★★ **CVE-2026-28905 sparse/dense re-arms on 14.40** — CLOSED as a null
+  result 2026-12-12. `p833` (sparse source, own-property check, 120 trigger
+  trials) → `SPARSE-CLEAN` + `SPARSE-OBJ-CLEAN`; `p834` (dense source, in-map
+  species capture) → `INMAP-CLEAN` with capture verified 60/60, plus
+  `POST-EXACT-CLEAN` and `UPSTREAM-POC-CLEAN`. Beacons:
+  `exploit/host/logs/beacons_20261212_092136.log`. The p665/p666
+  "LIVE, NO LEAK" verdict is withdrawn as invalid. **This proves nothing about
+  14.40 being patched:** `A-JIT` reported `JIT-UNCERTAIN`, so no OSR exit is
+  established. Doc: `findings/state/14.40-WEBKIT-DELTA.md` §5.
+- [ ] ★ **Run the readiness gate and record the score (p835)** — open guide entry
+  7 on the console, then `python3 tools/readiness.py` (newest log) or
+  `--all`. The tool refuses to score unmeasured stages: 0 = entry primitive
+  (25), 1 = JIT/OSR (10), 2 = renderer read (20), 3 = info leak (15), 4 = module
+  write (10), 5 = kernel read (10), 6 = kernel R/W + escape (10). Stage 0 is
+  already measured FAIL from p563/p593/p833/p834 beacons, so the current cap is
+  10/100. This is the scoreboard to move, in that order.
+- [ ] ★★★ **Establish JIT/FTL state on 14.40 (blocks interpreting p833/p834)** —
+  the timing heuristics are gone from both probes. `A-JITRATIO` now times the
+  same loop in an optimizable function and in an identical function containing
+  a direct `eval()` (never optimized by JSC/V8), growing the workload until the
+  slow sample is >=15 ms, so the ratio is independent of Sony's 1 ms timer.
+  Thresholds: `>=2.0` -> `JIT-CONFIRMED`, `<=1.6` -> `JIT-OFF`, else
+  `JIT-UNKNOWN`; validated on `node` (3.58/3.58/9.51) and `node --jitless`
+  (1.31/1.31/1.29). Remaining work is the console run itself: open guide
+  entry 5 (p833) / 5b (p834) and read `A-JITRATIO` + `A-JIT`. Until then every
+  clean JIT-dependent result on 14.40 stays uninformative rather than negative.
 - [ ] ★★★ **Aim a module/text write** — #284: no JS-visible write of a chosen module
   address yet; the source-verified design points the fake CSSFontFace variant at a
   zero page `A` so `MutableStyleProperties::setProperty` → `Vector::append` writes
@@ -106,14 +153,21 @@ primitive is still missing. Kernel read/write remains not demonstrated (`README.
   pointers") remains unreplicated and internally contested — see
   `findings/PASTAWITHPESTO_CROSSREF_2026-12-05.md` §C2. The deciding malformed-
   APNG probe below remains open.
-- [ ] ★★ **APNG malformed decoder probe (bench run)** — probe drafted and
-  offline-checked: `probes/phase23_info_leak/p832_apng_malformed_decoder.html`
-  (A valid control, B IDAT cut mid-row/no IEND, C declared-length overrun/no
-  CRC/no IEND, D corrupt CRC, E conforming-short contrast, F read-only
-  Canvas-UAF lane; see `findings/PROBE_AUDIT_P565_P569_APNG_2026-12-05.md`). Prior
-  captures (`v674b_apng_decoder_overread_20261029.txt` `ptrs=0`,
-  `p595-apng-overread`) used correct CRCs + IEND, so these malformed classes
-  were uncovered. Bench run remains open; success criterion per
+- [ ] ★★ **APNG malformed decoder probe (bench run) — probe restored, console run
+  pending.** `probes/phase23_info_leak/p832_apng_malformed_decoder.html` did not
+  exist in the tree; it was re-authored 2026-12-12 to the audited design and is
+  served as `/document/en/ps5/probes/p832.html` (guide entry 6). Variants: A
+  valid control, B IDAT cut mid-row/no IEND, C declared-length overrun/no CRC/no
+  IEND (with a 64x65536 0x41 groom), D corrupt CRC, E conforming-short contrast.
+  Follows `findings/PROBE_AUDIT_P565_P569_APNG_2026-12-05.md`; phase F (read-only
+  canvas-UAF lane) is deferred because the `p682` alias machinery it reuses is
+  not in this tree. Offline checks 2026-12-12: extracted-script `node --check` OK;
+  builders executed in Node — A 33087 B/IDAT 16459/CRC valid/IEND, B 6628 B/IDAT
+  6583/CRC valid/no IEND, C declared 16459 vs 6583 available/no IEND, D CRC bad/no
+  IEND, E fdAT 272/IEND. Prior captures (`v674b_apng_decoder_overread_20261029.txt`
+  `ptrs=0`, `p595-apng-overread`) used correct CRCs + IEND, so these malformed
+  classes were uncovered. Bench run blocked only by the console being offline
+  (`192.168.1.60` stopped answering ARP on 2026-12-12). Success criterion per
   `findings/PASTAWITHPESTO_CROSSREF_2026-12-05.md`: repeatable absolute qwords
   across fresh boots, absent in both controls. CRASH_CLASS: MODERATE.
 - [x] ~~**OffscreenCanvas readback**~~ — **retired: answered absent.** INDEX
@@ -183,4 +237,4 @@ primitive is still missing. Kernel read/write remains not demonstrated (`README.
 
 ---
 
-*Last updated: 2026-12-05 — Lua surface exhausted; WebKit read primitive + RIP control confirmed (FontFace UAF, #284/#305); remaining blockers are module-write aiming, the image-base A/B discriminator, and a kernel read primitive. Kernel R/W not demonstrated.*
+*Last updated: 2026-12-12 — p833/p834 ran clean on 14.40 (null; JIT state unmeasured — the old `A-JIT` returned `JIT-UNKNOWN`, and the new `A-JITRATIO` oracle is served but not yet run on the console). p832 (malformed APNG) re-authored and served as guide entry 6, unrun because the console went offline. Lua surface exhausted; WebKit read primitive + RIP control confirmed on 14.10 (FontFace UAF, #284/#305); remaining blockers are JIT confirmation, module-write aiming, the image-base discriminator, and a kernel read primitive. No 14.40 entry primitive and no kernel R/W demonstrated.*

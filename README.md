@@ -6,6 +6,13 @@
 
 WebKit userland exploitation, kernel attack-surface analysis, and a reproducible probe-and-evidence workflow.
 
+> [!NOTE]
+> **This fork adds a 14.40 feasibility investigation.** On 14.40 the two known
+> renderer entry primitives this tree has (FontFace `load()` and Canvas
+> `getContext()` reentrancy) are absent, and CVE-2026-28905 re-arms run clean.
+> Those are null results, not a patch-level claim. Current status, open items
+> and next steps are in [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md).
+
 [![Firmware](https://img.shields.io/badge/firmware-14.00--14.23-00439C)](findings/state/STATE.md)
 [![Milestone](https://img.shields.io/badge/milestone-~90%25-brightgreen)](findings/PROGRESS_AUDIT.md)
 [![Code exec](https://img.shields.io/badge/code%20exec-proven%20on%20retail%2014.00-brightgreen)](findings/state/STATUS.md)
@@ -45,10 +52,10 @@ Legend: **[PROVEN]** demonstrated on a real console, **[ANALYSIS]** designed or 
 
 ### The raw corpus
 
-- **4,050 probe files** in [`probes/`](probes/): 3,544 Lua, 402 HTML, and 97 JavaScript scripts that ran live against the console, grouped by phase.
-- **417 decompiled kernel functions** in [`details/kernel-decomp/`](details/kernel-decomp/): 145 ioctl handlers, 130 IPMI handlers, and 70 syscall functions.
-- **5,927 capture files** in [`details/`](details/), including 71 live beacon logs and the durable event history.
-- **420+ findings documents** in [`findings/`](findings/) (369 top-level plus 52 dedicated kernel-analysis docs), each graded `[M]` measured, `[R]` reported, or `[I]` inferred.
+- **493 probe files** in [`probes/`](probes/): 12 Lua, 395 HTML, and 85 JavaScript scripts, grouped by phase. (The upstream project's ~4,050-file corpus was **not** checked out into this sparse fork.)
+- **52 kernel-analysis documents** in [`findings/kernel/`](findings/kernel/). The upstream `details/kernel-decomp/` tree (417 decompiled functions: 145 ioctl, 130 IPMI, 70 syscall) is **not included in this sparse fork**.
+- **Beacon logs and event history** under [`exploit/host/logs/`](exploit/host/logs/). The upstream `details/` capture tree (5,927 files) is **not included in this sparse fork**.
+- **467 findings files** in [`findings/`](findings/) (407 top-level, 52 in `findings/kernel/`, 8 in `findings/state/`), each graded `[M]` measured, `[R]` reported, or `[I]` inferred.
 - An **offline test suite** (`python tools/verify_offline.py`) that checks the tooling and offset data with no console attached.
 
 ### Hardware research
@@ -76,17 +83,17 @@ Everything above is yours to clone, read, run offline, and extend. The one thing
 | [`exploit/`](exploit/) | The exploit chain: `webkit/` (UAF to userland R/W), `native/` (ROP, native calls, kernel payload), `firmware/` (per-version offsets and calibration), `poc/`, `host/` (local-LAN serving). |
 | [`probes/`](probes/) | Every probe script, grouped by type. Start at [`probes/INDEX.md`](probes/INDEX.md). |
 | [`findings/`](findings/) | All written findings and audits. Start at [`findings/INDEX.md`](findings/INDEX.md); kernel analysis in [`findings/kernel/`](findings/kernel/); live project state in [`findings/state/`](findings/state/). |
-| [`details/`](details/) | Raw dumped console data: result captures by type, `kernel-decomp/` decompilations, scrubbed `console-logs/`. |
-| [`tools/`](tools/), [`tests/`](tests/) | Offline analysis and the verification harness. |
+| `details/` | Raw dumped console data: result captures by type, `kernel-decomp/` decompilations, scrubbed `console-logs/`. **Not included in this sparse fork.** |
+| [`tools/`](tools/) | Offline analysis and the verification harness. |
 
-A fuller explanation of the workflow and conventions is in [`CLAUDE.md`](CLAUDE.md).
+A fuller explanation of the workflow and conventions is in [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md).
 
 ## Research progress
 
 <!-- RESEARCH_PROGRESS:START -->
 ## Research progress
 
-[![14.10 evidence-weighted milestone estimate: 90/100](findings/images/research_progress.svg)](findings/PROGRESS_AUDIT.md)
+**14.10 evidence-weighted milestone estimate: 90/100** — see [the audit](findings/PROGRESS_AUDIT.md).
 
 **90/100 (~90%) on a subjective, evidence-weighted milestone rubric.** This is not a measured percentage of unknown exploit work, time remaining, or probability of success. **Kernel read/write is in active development on 14.10, not yet verified end to end on device.** Hypervisor bypass is excluded from this score.
 
@@ -119,7 +126,7 @@ If this work helps you, or you just want to fuel the grind (consoles, hardware, 
 Independent replication is the most valuable contribution. Please:
 
 - bring **evidence**, a probe and the console capture it produced, and grade it (`[M]` measured, `[R]` reported, `[I]` inferred);
-- keep contributions **scrubbed** of IPs, MACs, URLs, console identifiers, keys, and personal data (see the checklist in [`CLAUDE.md`](CLAUDE.md));
+- keep contributions **scrubbed** of IPs, MACs, URLs, console identifiers, keys, and personal data (see the checklist in [`CONTRIBUTING.md`](CONTRIBUTING.md));
 - keep the offline suite green (`python tools/verify_offline.py`).
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for details.
