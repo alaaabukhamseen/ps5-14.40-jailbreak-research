@@ -1226,3 +1226,276 @@
 [LOG][ERR] code 404, message File not found
 [LOG] 192.168.1.12 GET /document/en/ps5/p563.html 404
 [DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p909.html 200
+[BEACON] [15:08:25] P909-START%20p909-v1 
+[BEACON] [15:08:25] P909-HAS%201 
+[BEACON] [15:08:25] P909-DIAG-PROBE%20rules%3D1%20nested%3D1 
+[BEACON] [15:08:25] P909-NEST-OK%201 
+[BEACON] [15:08:25] P909-HAS-OK%201 
+[BEACON] [15:08:25] P909-A-OK%20control%20survived%20one%20adoption 
+[BEACON] [15:08:25] P909-B-BEFORE%20adopting%20the%20same%20sheet%20into%20document%20and%20shadow%20root 
+[BEACON] [15:08:25] P909-B-ADOPTED%20both%20scopes%20now%20hold%20the%20same%20sheet 
+[BEACON] [15:08:25] P909-B-APPENDED%20.foo%20appended%3B%20matching%20%3Ahas(.foo)%20now 
+[BEACON] [15:08:25] P909-B-OK%20survived%20double%20adoption%20and%20matching 
+[BEACON] [15:08:25] P909-DONE%20p909-complete 
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p908.html 200
+[BEACON] [15:08:34] P908-START%20p908-v2 
+[BEACON] [15:08:34] P908-CONFIG%20nested%3D100%20padBig%3D1048576 
+[BEACON] [15:08:34] P908-MEM-OK%20held%3D100x1048576 
+[BEACON] [15:08:34] P908-SMALL-OK%20len%3D1099 
+[BEACON] [15:08:34] P908-BIG-BEGIN%20reading%20stack%20with%201MB%20display%20names 
+[BEACON] [15:08:34] P908-BIG-BUILT%20error%20object%20created 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p908.html 200
+[BEACON] [15:08:52] P908-START%20p908-v2 
+[BEACON] [15:08:53] P908-CONFIG%20nested%3D100%20padBig%3D1048576 
+[BEACON] [15:08:53] P908-MEM-OK%20held%3D100x1048576 
+[BEACON] [15:08:53] P908-SMALL-OK%20len%3D1099 
+[BEACON] [15:08:53] P908-BIG-BEGIN%20reading%20stack%20with%201MB%20display%20names 
+[BEACON] [15:08:53] P908-BIG-BUILT%20error%20object%20created 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p908.html 200
+[BEACON] [15:08:54] P908-START%20p908-v2 
+[BEACON] [15:08:54] P908-CONFIG%20nested%3D100%20padBig%3D1048576 
+[BEACON] [15:08:54] P908-MEM-OK%20held%3D100x1048576 
+[BEACON] [15:08:54] P908-SMALL-OK%20len%3D1099 
+[BEACON] [15:08:54] P908-BIG-BEGIN%20reading%20stack%20with%201MB%20display%20names 
+[BEACON] [15:08:54] P908-BIG-BUILT%20error%20object%20created 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p904.html 200
+[BEACON] [15:08:59] P904-START%20p904-v4 
+[BEACON] [15:08:59] P904-CLOCK%20res%3D0.001ms 
+[BEACON] [15:08:59] P904-PHASE%20run1%20begins%2C%20zero%20I%2FO%20until%20it%20ends 
+[BEACON] [15:08:59] P904-RUN-1%20sum%3D-28118336%20n%3D25%20head%3D13.00%20body%3D12.00%20ratio%3D1.08 
+[BEACON] [15:08:59] P904-TIER-1%20NO-TIER-UP 
+[BEACON] [15:08:59] P904-PHASE%20run1%20done%3B%20run2%20begins%20after%201s 
+[BEACON] [15:09:01] P904-RUN-2%20sum%3D-28118336%20n%3D25%20head%3D12.00%20body%3D12.00%20ratio%3D1.00 
+[BEACON] [15:09:01] P904-TIER-2%20NO-TIER-UP 
+[BEACON] [15:09:01] P904-VERDICT%20NO-TIER-UP 
+[BEACON] [15:09:01] P904-DONE%20p904-complete 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p909.html 200
+[BEACON] [15:11:45] P909-START%20p909-v1 
+[BEACON] [15:11:45] P909-HAS%201 
+[BEACON] [15:11:45] P909-DIAG-PROBE%20rules%3D1%20nested%3D1 
+[BEACON] [15:11:45] P909-NEST-OK%201 
+[BEACON] [15:11:45] P909-HAS-OK%201 
+[BEACON] [15:11:45] P909-A-OK%20control%20survived%20one%20adoption 
+[BEACON] [15:11:45] P909-B-BEFORE%20adopting%20the%20same%20sheet%20into%20document%20and%20shadow%20root 
+[BEACON] [15:11:45] P909-B-ADOPTED%20both%20scopes%20now%20hold%20the%20same%20sheet 
+[BEACON] [15:11:45] P909-B-APPENDED%20.foo%20appended%3B%20matching%20%3Ahas(.foo)%20now 
+[BEACON] [15:11:45] P909-B-OK%20survived%20double%20adoption%20and%20matching 
+[BEACON] [15:11:45] P909-DONE%20p909-complete 
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=8192 200
+[BEACON] [15:11:54] P910-START%20p910-v1 
+[BEACON] [15:11:54] P910-CONFIG%20pad%3D8192%20nested%3D100%20mode%3Dstack 
+[BEACON] [15:11:54] P910-HEAD-OK%20held%3D100x8192 
+[BEACON] [15:11:54] P910-BUILT%20Error 
+[BEACON] [15:11:54] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[BEACON] [15:11:54] P910-LEN%20len%3D819499 
+[BEACON] [15:11:54] P910-DONE%20p910-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=65536 200
+[BEACON] [15:11:57] P910-START%20p910-v1 
+[BEACON] [15:11:57] P910-CONFIG%20pad%3D65536%20nested%3D100%20mode%3Dstack 
+[BEACON] [15:11:57] P910-HEAD-OK%20held%3D100x65536 
+[BEACON] [15:11:57] P910-BUILT%20Error 
+[BEACON] [15:11:57] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[BEACON] [15:11:57] P910-LEN%20len%3D6553899 
+[BEACON] [15:11:57] P910-DONE%20p910-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=8192&ctl=1 200
+[BEACON] [15:12:00] P910-START%20p910-v1 
+[BEACON] [15:12:00] P910-CONFIG%20pad%3D8192%20nested%3D100%20mode%3Dcontrol 
+[BEACON] [15:12:00] P910-HEAD-OK%20held%3D100x8192 
+[BEACON] [15:12:00] P910-BUILT%20Error 
+[BEACON] [15:12:00] P910-CTL-BEGIN%20joining%20display%20names%2C%20not%20touching%20.stack 
+[BEACON] [15:12:00] P910-CTL-OK%20len%3D3276800 
+[BEACON] [15:12:00] P910-DONE%20p910-control-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=1048576 200
+[BEACON] [15:12:02] P910-START%20p910-v1 
+[BEACON] [15:12:02] P910-CONFIG%20pad%3D1048576%20nested%3D100%20mode%3Dstack 
+[BEACON] [15:12:03] P910-HEAD-OK%20held%3D100x1048576 
+[BEACON] [15:12:03] P910-BUILT%20Error 
+[BEACON] [15:12:03] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=1048576 200
+[BEACON] [15:12:34] P910-START%20p910-v1 
+[BEACON] [15:12:35] P910-CONFIG%20pad%3D1048576%20nested%3D100%20mode%3Dstack 
+[BEACON] [15:12:35] P910-HEAD-OK%20held%3D100x1048576 
+[BEACON] [15:12:35] P910-BUILT%20Error 
+[BEACON] [15:12:35] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=8192&gc=1 200
+[BEACON] [15:12:42] P910-START%20p910-v1 
+[BEACON] [15:12:42] P910-CONFIG%20pad%3D8192%20nested%3D100%20mode%3Dgc 
+[BEACON] [15:12:42] P910-HEAD-OK%20held%3D100x8192 
+[BEACON] [15:12:42] P910-BUILT%20Error 
+[BEACON] [15:12:42] P910-GC-BEGIN%20churning%20heap%20before%20the%20.stack%20read 
+[BEACON] [15:12:44] P910-GC-CHURNED%20rounds%3D4000 
+[BEACON] [15:12:44] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[BEACON] [15:12:45] P910-LEN%20len%3D819499 
+[BEACON] [15:12:45] P910-DONE%20p910-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=8192&gc=1 200
+[BEACON] [15:13:36] P910-START%20p910-v1 
+[BEACON] [15:13:36] P910-CONFIG%20pad%3D8192%20nested%3D100%20mode%3Dgc 
+[BEACON] [15:13:36] P910-HEAD-OK%20held%3D100x8192 
+[BEACON] [15:13:36] P910-BUILT%20Error 
+[BEACON] [15:13:36] P910-GC-BEGIN%20churning%20heap%20before%20the%20.stack%20read 
+[BEACON] [15:13:38] P910-GC-CHURNED%20rounds%3D4000 
+[BEACON] [15:13:38] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[BEACON] [15:13:38] P910-LEN%20len%3D819499 
+[BEACON] [15:13:38] P910-DONE%20p910-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] fuk01.ps5.update.playstation.net blocked (update)
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] fuk01.ps5.update.playstation.net blocked (update)
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] fuk01.ps5.update.playstation.net blocked (update)
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] fuk01.ps5.update.playstation.net blocked (update)
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] fuk01.ps5.update.playstation.net blocked (update)
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html?pad=8192 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p908.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p909.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/ 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
