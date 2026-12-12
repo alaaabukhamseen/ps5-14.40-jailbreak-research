@@ -608,3 +608,397 @@
 [DNS] ps5.np.playstation.net -> 192.168.1.12
 [DNS] ps5.np.playstation.net -> 192.168.1.12
 [DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p835.html 200
+[BEACON] [14:02:56] P835-START%20v1%20readiness-gate 
+[BEACON] [14:02:56] P835-A-ENV%20ua%3DMozilla%2F5.0%20(PlayStation%3B%20PlayStation%205%2F%2Cproof%3Dfunction%2Cproxy%3Dfunction 
+[BEACON] [14:02:56] P835-A-FEAT%20wasm%3Dundefined%2Csab%3Dundefined%2Coc%3Dundefined 
+[BEACON] [14:02:58] P835-B-CLOCK%20tick%3D1.000ms%2Cn%3D400000%2ChostileMin%3D15.00ms%2CnormMin%3D5.00ms 
+[BEACON] [14:02:58] P835-B-RATIO%203.00 
+[BEACON] [14:02:58] P835-B-VERDICT%20JIT-CONFIRMED%20(interpreter%203.0x%20slower%20than%20optimized%20code) 
+[BEACON] [14:02:58] P835-C-RESULT%20trials%3D20%2CtriggerFired%3D20%2CholesFilled%3D0 
+[BEACON] [14:02:59] P835-C-VERDICT%20SPARSE-CLEAN 
+[BEACON] [14:02:59] P835-D-RESULT%20re%3D1%2Cinner%3DYES%2Couter%3DYES%2Csame%3DSAME 
+[BEACON] [14:02:59] P835-D-VERDICT%20CANVAS-NO-UAF 
+[BEACON] [14:02:59] P835-GATE-STAGE%200%20entry-primitive%20w%3D25%20status%3DFAIL%20evidence%3Dcanvas%3Ano-uaf%2C28905-sparse%3ACLEAN 
+[BEACON] [14:02:59] P835-GATE-STAGE%201%20jit-osr%20w%3D10%20status%3DPASS%20evidence%3Dratio-oracle 
+[BEACON] [14:02:59] P835-GATE-STAGE%202%20renderer-read%20w%3D20%20status%3DBLOCKED%20reason%3Dno%20entry%20primitive 
+[BEACON] [14:02:59] P835-GATE-STAGE%203%20info-leak%20w%3D15%20status%3DBLOCKED%20reason%3Dneeds%20stage%202 
+[BEACON] [14:02:59] P835-GATE-STAGE%204%20module-write%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%202 
+[BEACON] [14:02:59] P835-GATE-STAGE%205%20kernel-read%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%204 
+[BEACON] [14:02:59] P835-GATE-STAGE%206%20kernel-rw-escape%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%205 
+[BEACON] [14:02:59] P835-GATE-TOTAL%2010%2F100%20measured%3D2%2F7%20(stages%200%20and%201%3B%202-6%20BLOCKED%20or%20UNMEASURED) 
+[BEACON] [14:02:59] P835-GATE-NOTE%20a%20score%20below%20100%20is%20not%20a%20bug%20in%20the%20page%3A%20stages%202-6%20need%20a%20live%20entry%20primitive%2C%20which%20is%20exactly%20what%2014.40%20does%20not%20have 
+[BEACON] [14:02:59] P835-DONE%20p835-complete 
+[LOG] 192.168.1.12 GET /document/en/ps5/fp.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p563.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/uaf.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/src/poc/p563i.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/src/poc/fontload.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p590.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p593.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p833.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p834.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p832.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p835.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/src/poc/p332.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/chain.html 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/fp.html 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/fingerprint.html 200
+[BEACON] [14:06:27] FP-opoysh-UA%3DMozilla%2F5.0%20(PlayStation%3B%20PlayStation%205%2F14.40)%20AppleWebKit%2F605.1.15%20(KHTML%2C%20like%20Gecko)%20Version%2F17.0%20Safari%2F605.1.15 
+[BEACON] [14:06:27] FP-opoysh-WEBKIT%3D605.1.15 
+[BEACON] [14:06:28] FP-opoysh-VERSION%3D17.0 
+[BEACON] [14:06:28] FP-opoysh-SAFARI%3D605.1.15 
+[BEACON] [14:06:28] FP-opoysh-FW%3D14.40 
+[BEACON] [14:06:28] FP-opoysh-PLATFORM%3DPlayStation%205 
+[BEACON] [14:06:28] FP-opoysh-CORES%3D4 
+[BEACON] [14:06:28] FP-opoysh-SCREEN%3D1920x1080%401 
+[BEACON] [14:06:28] FP-opoysh-FONTFACE%3Dfunction 
+[BEACON] [14:06:28] FP-opoysh-FONTSET%3Dtrue 
+[BEACON] [14:06:28] FP-opoysh-WASM%3Dundefined 
+[BEACON] [14:06:28] FP-opoysh-SAB%3Dundefined 
+[BEACON] [14:06:28] FP-opoysh-OFFSCREEN%3Dundefined 
+[BEACON] [14:06:28] FP-opoysh-WORKER%3Dfunction 
+[BEACON] [14:06:28] FP-opoysh-BIGINT%3Dfunction 
+[BEACON] [14:06:28] FP-opoysh-PROMISE%3Dfunction 
+[BEACON] [14:06:28] FP-opoysh-FACE_FAMILY%3Dfp0000 
+[BEACON] [14:06:28] FP-opoysh-FACE_STATUS%3Dunloaded 
+[BEACON] [14:06:28] FP-opoysh-FACE_LOADED%3Dobject 
+[BEACON] [14:06:28] FP-opoysh-FACE_LOAD%3Dfunction 
+[BEACON] [14:06:28] FP-opoysh-DONE%3D1 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p835.html 200
+[BEACON] [14:06:53] P835-START%20v1%20readiness-gate 
+[BEACON] [14:06:53] P835-A-ENV%20ua%3DMozilla%2F5.0%20(PlayStation%3B%20PlayStation%205%2F%2Cproof%3Dfunction%2Cproxy%3Dfunction 
+[BEACON] [14:06:53] P835-A-FEAT%20wasm%3Dundefined%2Csab%3Dundefined%2Coc%3Dundefined 
+[BEACON] [14:06:56] P835-B-CLOCK%20tick%3D1.000ms%2Cn%3D400000%2ChostileMin%3D15.00ms%2CnormMin%3D6.00ms 
+[BEACON] [14:06:56] P835-B-RATIO%202.50 
+[BEACON] [14:06:56] P835-B-VERDICT%20JIT-CONFIRMED%20(interpreter%202.5x%20slower%20than%20optimized%20code) 
+[BEACON] [14:06:56] P835-C-RESULT%20trials%3D20%2CtriggerFired%3D20%2CholesFilled%3D0 
+[BEACON] [14:06:56] P835-C-VERDICT%20SPARSE-CLEAN 
+[BEACON] [14:06:56] P835-D-RESULT%20re%3D1%2Cinner%3DYES%2Couter%3DYES%2Csame%3DSAME 
+[BEACON] [14:06:56] P835-D-VERDICT%20CANVAS-NO-UAF 
+[BEACON] [14:06:56] P835-GATE-STAGE%200%20entry-primitive%20w%3D25%20status%3DFAIL%20evidence%3Dcanvas%3Ano-uaf%2C28905-sparse%3ACLEAN 
+[BEACON] [14:06:56] P835-GATE-STAGE%201%20jit-osr%20w%3D10%20status%3DPASS%20evidence%3Dratio-oracle 
+[BEACON] [14:06:56] P835-GATE-STAGE%202%20renderer-read%20w%3D20%20status%3DBLOCKED%20reason%3Dno%20entry%20primitive 
+[BEACON] [14:06:56] P835-GATE-STAGE%203%20info-leak%20w%3D15%20status%3DBLOCKED%20reason%3Dneeds%20stage%202 
+[BEACON] [14:06:56] P835-GATE-STAGE%204%20module-write%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%202 
+[BEACON] [14:06:56] P835-GATE-STAGE%205%20kernel-read%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%204 
+[BEACON] [14:06:56] P835-GATE-STAGE%206%20kernel-rw-escape%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%205 
+[BEACON] [14:06:56] P835-GATE-TOTAL%2010%2F100%20measured%3D2%2F7%20(stages%200%20and%201%3B%202-6%20BLOCKED%20or%20UNMEASURED) 
+[BEACON] [14:06:56] P835-GATE-NOTE%20a%20score%20below%20100%20is%20not%20a%20bug%20in%20the%20page%3A%20stages%202-6%20need%20a%20live%20entry%20primitive%2C%20which%20is%20exactly%20what%2014.40%20does%20not%20have 
+[BEACON] [14:06:56] P835-DONE%20p835-complete 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/fp.html 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/fingerprint.html 200
+[BEACON] [14:09:53] FP-opoysh-UA%3DMozilla%2F5.0%20(PlayStation%3B%20PlayStation%205%2F14.40)%20AppleWebKit%2F605.1.15%20(KHTML%2C%20like%20Gecko)%20Version%2F17.0%20Safari%2F605.1.15 
+[BEACON] [14:09:53] FP-opoysh-WEBKIT%3D605.1.15 
+[BEACON] [14:09:53] FP-opoysh-VERSION%3D17.0 
+[BEACON] [14:09:53] FP-opoysh-SAFARI%3D605.1.15 
+[BEACON] [14:09:53] FP-opoysh-FW%3D14.40 
+[BEACON] [14:09:53] FP-opoysh-PLATFORM%3DPlayStation%205 
+[BEACON] [14:09:53] FP-opoysh-CORES%3D4 
+[BEACON] [14:09:53] FP-opoysh-SCREEN%3D1920x1080%401 
+[BEACON] [14:09:53] FP-opoysh-FONTFACE%3Dfunction 
+[BEACON] [14:09:53] FP-opoysh-FONTSET%3Dtrue 
+[BEACON] [14:09:53] FP-opoysh-WASM%3Dundefined 
+[BEACON] [14:09:53] FP-opoysh-SAB%3Dundefined 
+[BEACON] [14:09:53] FP-opoysh-OFFSCREEN%3Dundefined 
+[BEACON] [14:09:53] FP-opoysh-WORKER%3Dfunction 
+[BEACON] [14:09:53] FP-opoysh-BIGINT%3Dfunction 
+[BEACON] [14:09:53] FP-opoysh-PROMISE%3Dfunction 
+[BEACON] [14:09:53] FP-opoysh-FACE_FAMILY%3Dfp0000 
+[BEACON] [14:09:53] FP-opoysh-FACE_STATUS%3Dunloaded 
+[BEACON] [14:09:54] FP-opoysh-FACE_LOADED%3Dobject 
+[BEACON] [14:09:54] FP-opoysh-FACE_LOAD%3Dfunction 
+[BEACON] [14:09:54] FP-opoysh-DONE%3D1 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p563.html 200
+[BEACON] [14:09:55] P563-SETUP?t=1797073795191 
+[BEACON] [14:09:55] P563-LOAD-CALLED?t=1797073795229 
+[BEACON] [14:09:55] P563-RESOLVED?t=1797073795275 
+[BEACON] [14:09:56] P563-ALL-CLEAN-104?t=1797073795342 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/uaf.html 200
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073799292 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p447.js?1797073799791 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p447.js?1797073800008 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p447.js?1797073800174 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p447.js?1797073800324 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p447.js?1797073800475 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073800992 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073801142 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073801292 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073801459 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073801609 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073801776 404
+[LOG] 192.168.1.60 GET /document/en/ps5/uaf.html 200
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073805146 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p446.js?1797073805867 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p447.js?1797073806831 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p447.js?1797073807181 404
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/p563i.html 200
+[BEACON] [14:10:10] P563I-BOOT 
+[BEACON] [14:10:10] P563I-FONT-LOCAL%3D0 
+[BEACON] [14:10:10] P563I-SETUP 
+[BEACON] [14:10:10] P563I-GETTER-FIRED-1 
+[BEACON] [14:10:10] P563I-STYLE%3D1 
+[BEACON] [14:10:10] P563I-DELETE%3D1 
+[BEACON] [14:10:10] P563I-SET-SIZE%3D1 
+[BEACON] [14:10:10] P563I-BUFFERS%3D104 
+[BEACON] [14:10:10] P563I-RESOLVED 
+[BEACON] [14:10:10] P563I-CLEAN-104 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p590.html 200
+[BEACON] [14:10:13] G 
+[BEACON] [14:10:13] F1 
+[BEACON] [14:10:13] S1-2048 
+[BEACON] [14:10:13] L1-OK 
+[BEACON] [14:10:13] AMISS 
+[BEACON] [14:10:13] UAF1-NOHIT 
+[BEACON] [14:10:13] UAF2-NOTRIG,stage=1 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p593.html 200
+[BEACON] [14:10:15] G 
+[BEACON] [14:10:15] P1%3Are%3D1%2Cinner%3DYES%2Couter%3DYES 
+[BEACON] [14:10:15] P1%3Asame%3DSAME 
+[BEACON] [14:10:15] P1%3AFAIL-no-uaf 
+[BEACON] [14:10:15] ALIVE 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p833.html 200
+[BEACON] [14:10:16] P833-START%20v1 
+[BEACON] [14:10:17] P833-A-MAP%20native 
+[BEACON] [14:10:19] P833-A-CLOCK%20tick%3D1.000ms%2Cn%3D400000%2ChostileMin%3D15.00ms%2CnormMin%3D6.00ms 
+[BEACON] [14:10:19] P833-A-JITRATIO%202.50 
+[BEACON] [14:10:19] P833-A-JIT%20JIT-CONFIRMED%20(interpreter%202.5x%20slower%20than%20optimized%20code) 
+[BEACON] [14:10:19] P833-A-JITFEAT%20wasm%3Dundefined%2Csab%3Dundefined 
+[BEACON] [14:10:19] P833-A-HOLECHECK%20len%3D5%2Ckeys%3D0%2C2%2C4%2CcbIdx%3D0%2C2%2C4 
+[BEACON] [14:10:19] P833-B-RESULT%20own%3D160%2Choles%3D0%2CunexpectedHoles%3D0 
+[BEACON] [14:10:19] P833-B-VERDICT%20DENSE-CONTROL-OK 
+[BEACON] [14:10:19] P833-C-KEYS%20keys%3D0%2C2%2C4%2C5%2C6%2C7%2Clen%3D8 
+[BEACON] [14:10:20] P833-C-HOLES%20holesAt%3D1%2C3%2CcbIdx%3D0%2C2%2C4%2C5%2C6%2C7 
+[BEACON] [14:10:20] P833-C-VERDICT%20HOLE-SEMANTICS-OK 
+[BEACON] [14:10:20] P833-D-RESULT%20trials%3D120%2CtriggerFired%3D120%2CownWritten%3D720%2CholesObserved%3D240%2CholesFilled%3D0 
+[BEACON] [14:10:20] P833-D-VERDICT%20SPARSE-CLEAN%20(holes%20preserved%20through%20exit) 
+[BEACON] [14:10:20] P833-E-RESULT%20trials%3D80%2CholesFilled%3D0 
+[BEACON] [14:10:20] P833-E-VERDICT%20SPARSE-OBJ-CLEAN 
+[BEACON] [14:10:20] P833-DONE%20p833-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p833.html 200
+[BEACON] [14:10:23] P833-START%20v1 
+[BEACON] [14:10:23] P833-A-MAP%20native 
+[BEACON] [14:10:26] P833-A-CLOCK%20tick%3D1.000ms%2Cn%3D400000%2ChostileMin%3D15.00ms%2CnormMin%3D6.00ms 
+[BEACON] [14:10:26] P833-A-JITRATIO%202.50 
+[BEACON] [14:10:26] P833-A-JIT%20JIT-CONFIRMED%20(interpreter%202.5x%20slower%20than%20optimized%20code) 
+[BEACON] [14:10:26] P833-A-JITFEAT%20wasm%3Dundefined%2Csab%3Dundefined 
+[BEACON] [14:10:26] P833-A-HOLECHECK%20len%3D5%2Ckeys%3D0%2C2%2C4%2CcbIdx%3D0%2C2%2C4 
+[BEACON] [14:10:26] P833-B-RESULT%20own%3D160%2Choles%3D0%2CunexpectedHoles%3D0 
+[BEACON] [14:10:26] P833-B-VERDICT%20DENSE-CONTROL-OK 
+[BEACON] [14:10:26] P833-C-KEYS%20keys%3D0%2C2%2C4%2C5%2C6%2C7%2Clen%3D8 
+[BEACON] [14:10:26] P833-C-HOLES%20holesAt%3D1%2C3%2CcbIdx%3D0%2C2%2C4%2C5%2C6%2C7 
+[BEACON] [14:10:26] P833-C-VERDICT%20HOLE-SEMANTICS-OK 
+[BEACON] [14:10:26] P833-D-RESULT%20trials%3D120%2CtriggerFired%3D120%2CownWritten%3D720%2CholesObserved%3D240%2CholesFilled%3D0 
+[BEACON] [14:10:26] P833-D-VERDICT%20SPARSE-CLEAN%20(holes%20preserved%20through%20exit) 
+[BEACON] [14:10:27] P833-E-RESULT%20trials%3D80%2CholesFilled%3D0 
+[BEACON] [14:10:27] P833-E-VERDICT%20SPARSE-OBJ-CLEAN 
+[BEACON] [14:10:27] P833-DONE%20p833-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p832.html 200
+[BEACON] [14:10:29] P832-START%20v1-p832%20cases%3D5%2Cidat%3D16471%2Ctrunc%3D6583 
+[BEACON] [14:10:29] P832-A-CONSTRUCT%20validIEND%3Dy 
+[BEACON] [14:10:29] P832-A-valid-control-BEFORE%20bytes%3D33087 
+[BEACON] [14:10:30] P832-A-valid-control-LOAD%20accepted 
+[BEACON] [14:10:30] P832-A-valid-control-SCAN%20nz%3D8192%2Cfirst%3D0%2Crow0%3Dff0000ffff0000ff%2Crow63nz%3D128%2CptrLike%3D0%2Ckptr%3D0 
+[BEACON] [14:10:30] P832-A-valid-control-TAIL%20ff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ff 
+[BEACON] [14:10:30] P832-A-valid-control-VERDICT%20LOADED-zero-tail-nz%3D8192 
+[BEACON] [14:10:30] P832-B-cut-mid-row-BEFORE%20bytes%3D6628 
+[BEACON] [14:10:30] P832-B-cut-mid-row-LOAD%20accepted 
+[BEACON] [14:10:30] P832-B-cut-mid-row-SCAN%20nz%3D0%2Cfirst%3D-1%2Crow0%3D0000000000000000%2Crow63nz%3D0%2CptrLike%3D0%2Ckptr%3D0 
+[BEACON] [14:10:30] P832-B-cut-mid-row-TAIL%2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+[BEACON] [14:10:30] P832-B-cut-mid-row-VERDICT%20LOADED-NO-RESIDUE 
+[BEACON] [14:10:30] P832-C-len-overrun-BEFORE%20bytes%3D6624 
+[BEACON] [14:10:30] P832-C-GROOM%20staged%3D64x65536%20fill%3D41 
+[BEACON] [14:10:30] P832-C-len-overrun-LOAD%20accepted 
+[BEACON] [14:10:30] P832-C-len-overrun-SCAN%20nz%3D0%2Cfirst%3D-1%2Crow0%3D0000000000000000%2Crow63nz%3D0%2CptrLike%3D0%2Ckptr%3D0 
+[BEACON] [14:10:30] P832-C-len-overrun-TAIL%2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+[BEACON] [14:10:30] P832-C-len-overrun-VERDICT%20LOADED-NO-RESIDUE 
+[BEACON] [14:10:30] P832-D-bad-crc-BEFORE%20bytes%3D16504 
+[BEACON] [14:10:30] P832-D-bad-crc-LOAD%20accepted 
+[BEACON] [14:10:30] P832-D-bad-crc-SCAN%20nz%3D0%2Cfirst%3D-1%2Crow0%3D0000000000000000%2Crow63nz%3D0%2CptrLike%3D0%2Ckptr%3D0 
+[BEACON] [14:10:30] P832-D-bad-crc-TAIL%2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+[BEACON] [14:10:31] P832-D-bad-crc-VERDICT%20LOADED-NO-RESIDUE 
+[BEACON] [14:10:31] P832-E-conforming-short-BEFORE%20bytes%3D16896 
+[BEACON] [14:10:31] P832-E-conforming-short-LOAD%20accepted 
+[BEACON] [14:10:31] P832-E-conforming-short-SCAN%20nz%3D8192%2Cfirst%3D0%2Crow0%3Dff0000ffff0000ff%2Crow63nz%3D128%2CptrLike%3D0%2Ckptr%3D0 
+[BEACON] [14:10:31] P832-E-conforming-short-TAIL%20ff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ff 
+[BEACON] [14:10:31] P832-E-conforming-short-VERDICT%20LOADED-zero-tail-nz%3D8192 
+[BEACON] [14:10:31] P832-DONE%20p832-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p835.html 200
+[BEACON] [14:10:36] P835-START%20v1%20readiness-gate 
+[BEACON] [14:10:36] P835-A-ENV%20ua%3DMozilla%2F5.0%20(PlayStation%3B%20PlayStation%205%2F%2Cproof%3Dfunction%2Cproxy%3Dfunction 
+[BEACON] [14:10:37] P835-A-FEAT%20wasm%3Dundefined%2Csab%3Dundefined%2Coc%3Dundefined 
+[BEACON] [14:10:39] P835-B-CLOCK%20tick%3D1.000ms%2Cn%3D400000%2ChostileMin%3D15.00ms%2CnormMin%3D5.00ms 
+[BEACON] [14:10:39] P835-B-RATIO%203.00 
+[BEACON] [14:10:39] P835-B-VERDICT%20JIT-CONFIRMED%20(interpreter%203.0x%20slower%20than%20optimized%20code) 
+[BEACON] [14:10:40] P835-C-RESULT%20trials%3D20%2CtriggerFired%3D20%2CholesFilled%3D0 
+[BEACON] [14:10:40] P835-C-VERDICT%20SPARSE-CLEAN 
+[BEACON] [14:10:40] P835-D-RESULT%20re%3D1%2Cinner%3DYES%2Couter%3DYES%2Csame%3DSAME 
+[BEACON] [14:10:40] P835-D-VERDICT%20CANVAS-NO-UAF 
+[BEACON] [14:10:40] P835-GATE-STAGE%200%20entry-primitive%20w%3D25%20status%3DFAIL%20evidence%3Dcanvas%3Ano-uaf%2C28905-sparse%3ACLEAN 
+[BEACON] [14:10:40] P835-GATE-STAGE%201%20jit-osr%20w%3D10%20status%3DPASS%20evidence%3Dratio-oracle 
+[BEACON] [14:10:40] P835-GATE-STAGE%202%20renderer-read%20w%3D20%20status%3DBLOCKED%20reason%3Dno%20entry%20primitive 
+[BEACON] [14:10:40] P835-GATE-STAGE%203%20info-leak%20w%3D15%20status%3DBLOCKED%20reason%3Dneeds%20stage%202 
+[BEACON] [14:10:40] P835-GATE-STAGE%204%20module-write%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%202 
+[BEACON] [14:10:40] P835-GATE-STAGE%205%20kernel-read%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%204 
+[BEACON] [14:10:40] P835-GATE-STAGE%206%20kernel-rw-escape%20w%3D10%20status%3DBLOCKED%20reason%3Dneeds%20stage%205 
+[BEACON] [14:10:40] P835-GATE-TOTAL%2010%2F100%20measured%3D2%2F7%20(stages%200%20and%201%3B%202-6%20BLOCKED%20or%20UNMEASURED) 
+[BEACON] [14:10:40] P835-GATE-NOTE%20a%20score%20below%20100%20is%20not%20a%20bug%20in%20the%20page%3A%20stages%202-6%20need%20a%20live%20entry%20primitive%2C%20which%20is%20exactly%20what%2014.40%20does%20not%20have 
+[BEACON] [14:10:40] P835-DONE%20p835-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/src/poc/p332.html 200
+[BEACON] [14:10:59] P332-BOOT 
+[BEACON] [14:10:59] P332-CONTROL-OK-25 
+[BEACON] [14:11:00] P332-VAR-plain-upper-START 
+[BEACON] [14:11:00] P332-VAR-plain-upper-OK 
+[BEACON] [14:11:00] P332-VAR-plain-full-START 
+[BEACON] [14:11:00] P332-VAR-plain-full-OK 
+[BEACON] [14:11:00] P332-VAR-plain-cap-START 
+[BEACON] [14:11:00] P332-VAR-plain-cap-OK 
+[BEACON] [14:11:00] P332-VAR-multi-upper-START 
+[BEACON] [14:11:00] P332-VAR-multi-upper-OK 
+[BEACON] [14:11:00] P332-VAR-multi-full-START 
+[BEACON] [14:11:00] P332-VAR-multi-full-OK 
+[BEACON] [14:11:00] P332-VAR-plain-upper-1opt-START 
+[BEACON] [14:11:00] P332-VAR-plain-upper-1opt-OK 
+[BEACON] [14:11:00] P332-VAR-multi-upper-1opt-START 
+[BEACON] [14:11:00] P332-VAR-multi-upper-1opt-OK 
+[BEACON] [14:11:00] P332-ALIVE 
+[BEACON] [14:11:02] P332-ALIVE2 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/chain.html 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/main.js 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/core.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/firmware/offsets/14.40.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/firmware/calibration/14.40.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/firmware/impl.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/webkit/arw.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/native/resolve.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/native/boot.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/native/rop.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/native/call.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/native/arena.js?v=1797073878261 200
+[LOG] 192.168.1.60 GET /document/en/ps5/src/userland.js?v=1797073878261 200
+[BEACON] [14:11:19] SETUP independentContexts=800|pregrown=1|dash=10|headers=0,32|sets=3|getterPairs=1700|thenStages=12|postChecks=72|controls=ok
+[BEACON] [14:11:19] LOG [+] trigger armed
+[BEACON] [14:11:19] LOAD_ENTER arm=trigger
+[BEACON] [14:11:19] SCAN_ENTER resolved=true|then=true|thenJob=true|faceSpray=300|strings=800|copies=800|stages=0
+[BEACON] [14:11:19] LOG [-] verdict: INCONCLUSIVE_THENABLE_WINNER_MISS
+[BEACON] [14:11:19] BOOT rev=packed-winnerview-self-read1|arm=trigger|pairs=800|faceSpray=300|backend=classic-bmalloc|earlyStringIdx=1523|earlyDashIdx=1527|stageBiasCells=11|keyNonce=0x00100c00
+[BEACON] [14:11:19] RESOLVE faces=2
+[BEACON] [14:11:19] VERDICT INCONCLUSIVE_THENABLE_WINNER_MISS
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p900.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p902.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p903.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/index.html 200
+[BEACON] [14:18:14] P900-SERVE-TEST 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p902.html 200
+[BEACON] [14:19:47] P902-START%20p902-v1 
+[BEACON] [14:19:47] P902-FIRST%20proxy.foo%3Dgot%20foo 
+[BEACON] [14:19:47] P902-BEFORE-CHANGE%20setting%20handler%20prototype%20to%20null 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p902.html 200
+[BEACON] [14:20:17] P902-START%20p902-v1 
+[BEACON] [14:20:17] P902-FIRST%20proxy.foo%3Dgot%20foo 
+[BEACON] [14:20:17] P902-BEFORE-CHANGE%20setting%20handler%20prototype%20to%20null 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p902.html 200
+[BEACON] [14:20:19] P902-START%20p902-v1 
+[BEACON] [14:20:19] P902-FIRST%20proxy.foo%3Dgot%20foo 
+[BEACON] [14:20:19] P902-BEFORE-CHANGE%20setting%20handler%20prototype%20to%20null 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p903.html 200
+[BEACON] [14:20:28] P903-START%20p903-v1 
+[BEACON] [14:20:28] P903-BEFORE%20evaluating%20class%20with%20%22foo%22.%23m 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p903.html 200
+[BEACON] [14:20:31] P903-START%20p903-v1 
+[BEACON] [14:20:31] P903-BEFORE%20evaluating%20class%20with%20%22foo%22.%23m 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p903.html 200
+[BEACON] [14:20:32] P903-START%20p903-v1 
+[BEACON] [14:20:32] P903-BEFORE%20evaluating%20class%20with%20%22foo%22.%23m 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p903.html 200
+[BEACON] [14:20:33] P903-START%20p903-v1 
+[BEACON] [14:20:33] P903-BEFORE%20evaluating%20class%20with%20%22foo%22.%23m 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p903.html 200
+[BEACON] [14:20:34] P903-START%20p903-v1 
+[BEACON] [14:20:34] P903-BEFORE%20evaluating%20class%20with%20%22foo%22.%23m 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p900.html 200
+[BEACON] [14:20:38] P900-START%20p900-v1 
+[BEACON] [14:20:38] P900-CONTROL-TIME%201 
+[BEACON] [14:20:39] P900-TRAINED%202000000 
+[BEACON] [14:20:39] P900-TAINT-CANON%20getTime%3DNaN 
+[BEACON] [14:20:39] P900-CANON-OK%20sloppy%20write%20was%20a%20no-op 
+[BEACON] [14:20:39] P900-TAINTED%20getTime-bits-set%3D0xfffe000041414141 
+[BEACON] [14:20:39] P900-BEFORE-DEREF%20next%20statement%20is%20t.foo%3D1 
+[BEACON] [14:20:39] P900-SURVIVED%20no%20dereference%3B%20payload%20purified%20or%20JIT%20path%20not%20taken 
+[BEACON] [14:20:39] P900-DONE%20p900-complete 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p904.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/index.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p906.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/assets/awebp-frame-exceeds-canvas.webp 200
+[LOG] 192.168.1.12 GET /document/en/ps5/index.html 200
