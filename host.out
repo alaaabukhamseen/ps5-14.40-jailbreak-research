@@ -1197,3 +1197,32 @@
 [DNS] ps5.np.playstation.net -> 192.168.1.12
 [LOG] 192.168.1.12 GET /document/en/ps5/probes/p909.html 200
 [DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p909.html 200
+[BEACON] [15:07:07] P909-START%20p909-v1 
+[BEACON] [15:07:07] P909-HAS%201 
+[BEACON] [15:07:08] P909-DIAG-PROBE%20rules%3D1%20nested%3D1 
+[BEACON] [15:07:08] P909-NEST-OK%201 
+[BEACON] [15:07:08] P909-HAS-OK%201 
+[BEACON] [15:07:08] P909-A-OK%20control%20survived%20one%20adoption 
+[BEACON] [15:07:08] P909-B-BEFORE%20adopting%20the%20same%20sheet%20into%20document%20and%20shadow%20root 
+[BEACON] [15:07:08] P909-B-ADOPTED%20both%20scopes%20now%20hold%20the%20same%20sheet 
+[BEACON] [15:07:08] P909-B-APPENDED%20.foo%20appended%3B%20matching%20%3Ahas(.foo)%20now 
+[BEACON] [15:07:09] P909-B-OK%20survived%20double%20adoption%20and%20matching 
+[BEACON] [15:07:09] P909-DONE%20p909-complete 
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.12 GET /document/en/ps5/ 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p904.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p908.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p909.html 200
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p907.html 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.12 GET /document/en/ps5/corpus/00-manifest-v3-default-src-block-non-https-sche.html 404
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.12 GET /document/en/ps5/p563.html 404
+[DNS] ps5.np.playstation.net -> 192.168.1.12
