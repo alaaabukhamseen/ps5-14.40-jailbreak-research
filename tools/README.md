@@ -40,6 +40,41 @@ entropy as a heuristic — high entropy is reported as "encrypted or
 compressed", never as proof. See
 [`findings/FW_ANALYSIS_TOOLING_2026-12-12.md`](../findings/FW_ANALYSIS_TOOLING_2026-12-12.md).
 
+## fwcoverage.py
+
+Read-only firmware coverage audit. Derives calibration state, the served guide
+set, and beacon-log markers from files instead of prose:
+
+```bash
+python tools/fwcoverage.py
+python tools/fwcoverage.py --json
+python -m unittest tools.test_fwcoverage -v
+```
+
+Reads `exploit/firmware/{offsets,calibration}/*.js` with JavaScript comments
+stripped, so a header sentence such as "set calibrated: true" cannot be
+mistaken for the property. Reports per-firmware calibration, guide links whose
+target is missing, and probe markers found in `exploit/host/logs`. A log is
+attributed to a firmware only when its fingerprint beacon emitted `FW=<version>`;
+unattributed logs are counted, not guessed.
+
+## envcheck.py
+
+Read-only pre-flight for the guide-browser environment (no console write, no
+server start):
+
+```bash
+python tools/envcheck.py
+python tools/envcheck.py --host 192.168.1.12 --port 443 --console 192.168.1.60
+python tools/envcheck.py --no-console-probe --json
+```
+
+Lists TCP/UDP listeners from `/proc/net`, fetches every guide entry from
+`https://<host>/document/en/ps5/` (self-signed certificate accepted) and checks
+that each returns 200 with a body, then reports the console's ARP state and TCP
+handshake result. Exit 0 only when the host site passes and the console is
+reachable; `--no-console-probe` checks the host alone.
+
 ## audit_p693_walk.py
 
 Offline cross-check of committed P693 walk beacons (no PS5, no probe run):

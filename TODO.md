@@ -10,12 +10,12 @@
 > therefore not reachable by adding probes — see `findings/state/14.40-WEBKIT-DELTA.md`
 > §5.4 for the weights and the four stages this tree has never demonstrated.
 >
-> **Last updated:** 2026-12-12. **CVE-2026-28905 re-arms (p833/p834) are run and
-> clean on 14.40** — a null result, because the JIT state is unmeasured on the
-> console; see `findings/state/14.40-WEBKIT-DELTA.md` §5.1-§5.2. A conclusive
-> JIT oracle (`A-JITRATIO`) is now in both probes but has not been run on the
-> console yet, and `p832` (malformed APNG) was re-authored and is served as
-> guide entry 6, also unrun.
+> **Last updated:** 2026-12-12 13:47. **CVE-2026-28905 re-arms (p833/p834) ran
+> clean on 14.40 with the JIT confirmed active (`A-JITRATIO` 2.5–3.0)** — a
+> negative result for those shapes, not a patch claim; see
+> `findings/state/14.40-WEBKIT-DELTA.md` §5.1-§5.2. `p832` (malformed APNG) also
+> ran: A/E load with a zero tail, B/C/D leave no residue. Entry 7 (p835) has not
+> run, so the readiness score is still unmeasured.
 > The Lua loader kernel attack surface is **exhausted**
 > (zero kernel pointers across ~400 syscalls, Sony range 532-676, 32M ioctl calls;
 > `README.md` progress block: 75/100, audited 2026-11-22). **WebKit FontFace UAF is
@@ -70,9 +70,10 @@ primitive is still missing. Kernel read/write remains not demonstrated (`README.
   species capture) → `INMAP-CLEAN` with capture verified 60/60, plus
   `POST-EXACT-CLEAN` and `UPSTREAM-POC-CLEAN`. Beacons:
   `exploit/host/logs/beacons_20261212_092136.log`. The p665/p666
-  "LIVE, NO LEAK" verdict is withdrawn as invalid. **This proves nothing about
-  14.40 being patched:** `A-JIT` reported `JIT-UNCERTAIN`, so no OSR exit is
-  established. Doc: `findings/state/14.40-WEBKIT-DELTA.md` §5.
+  "LIVE, NO LEAK" verdict is withdrawn as invalid. `A-JIT` first reported
+  `JIT-UNCERTAIN`; the 13:46 re-run with `A-JITRATIO` reported `JIT-CONFIRMED`
+  (2.50), so the JIT was active and the clean result is a genuine negative for
+  this shape. **Still not a patch claim** — see `findings/state/14.40-WEBKIT-DELTA.md` §5.
 - [ ] ★ **Run the readiness gate and record the score (p835)** — open guide entry
   7 on the console, then `python3 tools/readiness.py` (newest log) or
   `--all`. The tool refuses to score unmeasured stages: 0 = entry primitive
@@ -80,16 +81,16 @@ primitive is still missing. Kernel read/write remains not demonstrated (`README.
   write (10), 5 = kernel read (10), 6 = kernel R/W + escape (10). Stage 0 is
   already measured FAIL from p563/p593/p833/p834 beacons, so the current cap is
   10/100. This is the scoreboard to move, in that order.
-- [ ] ★★★ **Establish JIT/FTL state on 14.40 (blocks interpreting p833/p834)** —
+- [x] ★★★ **Establish JIT/FTL state on 14.40 (blocks interpreting p833/p834)** —
   the timing heuristics are gone from both probes. `A-JITRATIO` now times the
   same loop in an optimizable function and in an identical function containing
   a direct `eval()` (never optimized by JSC/V8), growing the workload until the
   slow sample is >=15 ms, so the ratio is independent of Sony's 1 ms timer.
   Thresholds: `>=2.0` -> `JIT-CONFIRMED`, `<=1.6` -> `JIT-OFF`, else
   `JIT-UNKNOWN`; validated on `node` (3.58/3.58/9.51) and `node --jitless`
-  (1.31/1.31/1.29). Remaining work is the console run itself: open guide
-  entry 5 (p833) / 5b (p834) and read `A-JITRATIO` + `A-JIT`. Until then every
-  clean JIT-dependent result on 14.40 stays uninformative rather than negative.
+  (1.31/1.31/1.29). **Console run 2026-12-12 13:46:** `A-JITRATIO 2.50` ->
+  `JIT-CONFIRMED` on p833, and `3.00`/`2.50` on p834. Closed: the JIT is
+  active on 14.40, so the clean re-arm results are negative, not uninformative.
 - [ ] ★★★ **Aim a module/text write** — #284: no JS-visible write of a chosen module
   address yet; the source-verified design points the fake CSSFontFace variant at a
   zero page `A` so `MutableStyleProperties::setProperty` → `Vector::append` writes
@@ -237,4 +238,4 @@ primitive is still missing. Kernel read/write remains not demonstrated (`README.
 
 ---
 
-*Last updated: 2026-12-12 — p833/p834 ran clean on 14.40 (null; JIT state unmeasured — the old `A-JIT` returned `JIT-UNKNOWN`, and the new `A-JITRATIO` oracle is served but not yet run on the console). p832 (malformed APNG) re-authored and served as guide entry 6, unrun because the console went offline. Lua surface exhausted; WebKit read primitive + RIP control confirmed on 14.10 (FontFace UAF, #284/#305); remaining blockers are JIT confirmation, module-write aiming, the image-base discriminator, and a kernel read primitive. No 14.40 entry primitive and no kernel R/W demonstrated.*
+*Last updated: 2026-12-12 13:47 — p833/p834 ran clean on 14.40 with the JIT confirmed active (`A-JITRATIO` 2.50–3.00 -> `JIT-CONFIRMED`), so they are negative results for those shapes, not a patch claim. p832 (malformed APNG) ran: A/E `LOADED-zero-tail`, B/C/D `LOADED-NO-RESIDUE`. Entry 7 (p835) has not run, so the readiness score stays unmeasured. Lua surface exhausted; WebKit read primitive + RIP control confirmed on 14.10 (FontFace UAF, #284/#305); remaining blockers are module-write aiming, the image-base discriminator, and a kernel read primitive. No 14.40 entry primitive and no kernel R/W demonstrated.*

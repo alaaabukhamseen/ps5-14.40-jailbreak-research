@@ -1,19 +1,20 @@
 <div align="center">
 
-# PS5 Firmware 14.00 to 14.23 Jailbreak Research
+# PS5 Firmware 14.00 to 14.40 Jailbreak Research
 
-**Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23.**
+**Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.40.**
 
 WebKit userland exploitation, kernel attack-surface analysis, and a reproducible probe-and-evidence workflow.
 
 > [!NOTE]
 > **This fork adds a 14.40 feasibility investigation.** On 14.40 the two known
 > renderer entry primitives this tree has (FontFace `load()` and Canvas
-> `getContext()` reentrancy) are absent, and CVE-2026-28905 re-arms run clean.
-> Those are null results, not a patch-level claim. Current status, open items
-> and next steps are in [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md).
+> `getContext()` reentrancy) are absent, and CVE-2026-28905 re-arms run clean
+> with the JIT confirmed active (ratio 2.5–3.0). Those are null results for
+> those shapes, not a proven patch level. Current status, open items and next
+> steps are in [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md).
 
-[![Firmware](https://img.shields.io/badge/firmware-14.00--14.23-00439C)](findings/state/STATE.md)
+[![Firmware](https://img.shields.io/badge/firmware-14.00--14.40-00439C)](findings/state/STATE.md)
 [![Milestone](https://img.shields.io/badge/milestone-~90%25-brightgreen)](findings/PROGRESS_AUDIT.md)
 [![Code exec](https://img.shields.io/badge/code%20exec-proven%20on%20retail%2014.00-brightgreen)](findings/state/STATUS.md)
 [![Kernel R/W](https://img.shields.io/badge/kernel%20R%2FW-in%20active%20development-orange)](findings/PROGRESS_AUDIT.md)
@@ -52,7 +53,7 @@ Legend: **[PROVEN]** demonstrated on a real console, **[ANALYSIS]** designed or 
 
 ### The raw corpus
 
-- **493 probe files** in [`probes/`](probes/): 12 Lua, 395 HTML, and 85 JavaScript scripts, grouped by phase. (The upstream project's ~4,050-file corpus was **not** checked out into this sparse fork.)
+- **494 probe files** in [`probes/`](probes/): 12 Lua, 395 HTML, 85 JavaScript, and 2 Markdown files, grouped by phase. (The upstream project's ~4,050-file corpus was **not** checked out into this sparse fork.)
 - **52 kernel-analysis documents** in [`findings/kernel/`](findings/kernel/). The upstream `details/kernel-decomp/` tree (417 decompiled functions: 145 ioctl, 130 IPMI, 70 syscall) is **not included in this sparse fork**.
 - **Beacon logs and event history** under [`exploit/host/logs/`](exploit/host/logs/). The upstream `details/` capture tree (5,927 files) is **not included in this sparse fork**.
 - **467 findings files** in [`findings/`](findings/) (407 top-level, 52 in `findings/kernel/`, 8 in `findings/state/`), each graded `[M]` measured, `[R]` reported, or `[I]` inferred.

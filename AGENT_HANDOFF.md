@@ -5,14 +5,16 @@ continue without re-deriving the results.
 
 ## Bottom line (all negative)
 
-**14.40 is patched, not uncalibrated.** Both renderer entry primitives this
-repository has are gone on 14.40. There is no known path to a jailbreak on
-this firmware from this tree.
+**No entry primitive was found on 14.40, and 14.40 is still uncalibrated.**
+Both renderer entry primitives this repository has return clean on 14.40. That
+is consistent with the upstream fixes but is **not** a proven patch level —
+two absent bug shapes do not establish one. There is no known path to a
+jailbreak on this firmware from this tree.
 
 | Primitive | 14.10 | your 14.40 | Result |
 |---|---|---|---|
-| FontFaceSet::load() UAF (313577 et al.) | `HIT-b19-s192-o0-n9` | clean — 4 shapes, 416 buffers | patched |
-| Canvas `getContext()` UAF (CVE-2026-43720) | `same=DIFFERENT` → UAF | `same=SAME` → no UAF | patched |
+| FontFaceSet::load() UAF (313577 et al.) | `HIT-b19-s192-o0-n9` | clean — 4 shapes, 416 buffers | clean (consistent with fix) |
+| Canvas `getContext()` UAF (CVE-2026-43720) | `same=DIFFERENT` → UAF | `same=SAME` → no UAF | clean (consistent with fix) |
 
 Even if an entry point existed, **this repo is not a jailbreak on any
 firmware.** Its own audit (`findings/PROGRESS_AUDIT.md`): kernel R/W 8/10,
@@ -60,9 +62,10 @@ session and are stale.
   `findings/state/14.40-WEBKIT-DELTA.md` §5.1–§5.3.
 - `p665`/`p666` are **retired as CVE oracles** (their `!== undefined` classifier
   counted ordinary callback results as stale data).
-- **Interpretation:** null, not patched. `A-JIT` is `JIT-UNKNOWN` on the
-  console's timer, so no OSR exit is established and a clean run is
-  uninformative rather than negative.
+- **Interpretation:** null, not a patch claim. After the JIT oracle was
+  replaced, the 13:46 re-run measured `A-JITRATIO 2.50` → `JIT-CONFIRMED` on
+  14.40, so the JIT was active and the clean result is a genuine negative for
+  this shape — not an artefact of an interpreter-only path.
 
 Both open items from the previous update were worked in the same session:
 
@@ -71,8 +74,9 @@ Both open items from the previous update were worked in the same session:
   containing a direct `eval()`, which JSC/V8 never optimize. Workload is grown
   until the slow sample is >=15 ms, so the ratio does not depend on the timer.
   `>=2.0` -> `JIT-CONFIRMED`, `<=1.6` -> `JIT-OFF`, else `JIT-UNKNOWN`. Validated
-  on `node` (3.58/3.58/9.51) and `node --jitless` (1.31/1.31/1.29). Served, but
-  **not yet run on the console** — the clean p833/p834 runs above predate it.
+  on `node` (3.58/3.58/9.51) and `node --jitless` (1.31/1.31/1.29). **Run on the
+  console 2026-12-12 at 13:46:** p833 `2.50`, p834 `3.00` then `2.50` — all
+  three returned `JIT-CONFIRMED`.
 - **`p832` re-authored and served.** `probes/phase23_info_leak/p832_apng_malformed_decoder.html`
   exists again (it never did in this tree), following the audited A-E design;
   builders verified in Node against the audit's exact byte counts; served as
@@ -89,10 +93,12 @@ and p833/p834 clean), so the cap is 10/100 until a new entry primitive exists;
 14.10 scores 60/100 on the same rubric. **80% would require stages 4-6, which
 this tree has never demonstrated on any firmware** — no probe can add them.
 
-Both console runs are blocked by the console itself: `192.168.1.60` stopped
-answering ARP on 2026-12-12 (powered off or off Wi-Fi). When it is back, run
-guide entries 5, 5b and 6, then read `A-JITRATIO`/`A-JIT` for the JIT question
-and the `*-LOAD`/`*-VERDICT` lines for the APNG question.
+The console came back online and ran guide entries 5, 5b, 6 and 4 on 2026-12-12
+at 13:46–13:47 (`beacons_20261212_092136.log`): p833 `SPARSE-CLEAN` /
+`SPARSE-OBJ-CLEAN`, p834 `INMAP-CLEAN` / `POST-EXACT-CLEAN` /
+`UPSTREAM-POC-CLEAN`, p832 A/E `LOADED-zero-tail`, B/C/D `LOADED-NO-RESIDUE`,
+p332 control `OK`. **Guide entry 7 (p835) has still not run**, so the readiness
+score remains unmeasured — that is the one remaining console action.
 
 ## What was actually tested (the evidence)
 
