@@ -1002,3 +1002,116 @@
 [LOG] 192.168.1.12 GET /document/en/ps5/probes/p906.html 200
 [LOG] 192.168.1.12 GET /document/en/ps5/probes/assets/awebp-frame-exceeds-canvas.webp 200
 [LOG] 192.168.1.12 GET /document/en/ps5/index.html 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/src/poc/font.otf 200
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/assets/candidate.ttf 404
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p904.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p906.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p907.html 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/assets/awebp-frame-exceeds-canvas.webp 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p904.html 200
+[BEACON] [14:40:12] P904-START%20p904-v2 
+[BEACON] [14:40:12] P904-CLOCK%20tick%3D0.001ms 
+[BEACON] [14:40:12] P904-CH%201%3A0.00 
+[BEACON] [14:40:12] P904-CH%202%3A34.00 
+[BEACON] [14:40:12] P904-CH%203%3A37.00 
+[BEACON] [14:40:12] P904-CH%204%3A34.00 
+[BEACON] [14:40:12] P904-CH%205%3A37.00 
+[BEACON] [14:40:12] P904-CH%206%3A33.00 
+[BEACON] [14:40:12] P904-CH%207%3A32.00 
+[BEACON] [14:40:12] P904-CH%208%3A32.00 
+[BEACON] [14:40:12] P904-CH%209%3A34.00 
+[BEACON] [14:40:12] P904-CH%2010%3A32.00 
+[BEACON] [14:40:12] P904-CH%2011%3A32.00 
+[BEACON] [14:40:12] P904-CH%2012%3A32.00 
+[BEACON] [14:40:12] P904-CH%2013%3A35.00 
+[BEACON] [14:40:12] P904-CH%2014%3A34.00 
+[BEACON] [14:40:12] P904-CH%2015%3A33.00 
+[BEACON] [14:40:12] P904-CH%2016%3A33.00 
+[BEACON] [14:40:12] P904-CH%2017%3A31.00 
+[BEACON] [14:40:12] P904-CH%2018%3A34.00 
+[BEACON] [14:40:12] P904-CH%2019%3A33.00 
+[BEACON] [14:40:12] P904-CH%2020%3A34.00 
+[BEACON] [14:40:12] P904-CH%2021%3A33.00 
+[BEACON] [14:40:13] P904-CH%2022%3A33.00 
+[BEACON] [14:40:13] P904-CH%2023%3A33.00 
+[BEACON] [14:40:13] P904-CH%2024%3A34.00 
+[BEACON] [14:40:13] P904-CH%2025%3A33.00 
+[BEACON] [14:40:13] P904-CH%2026%3A35.00 
+[BEACON] [14:40:13] P904-CH%2027%3A33.00 
+[BEACON] [14:40:13] P904-CH%2028%3A35.00 
+[BEACON] [14:40:13] P904-CH%2029%3A33.00 
+[BEACON] [14:40:13] P904-CH%2030%3A34.00 
+[BEACON] [14:40:13] P904-CH%2031%3A33.00 
+[BEACON] [14:40:13] P904-CH%2032%3A34.00 
+[BEACON] [14:40:13] P904-CH%2033%3A33.00 
+[BEACON] [14:40:13] P904-CH%2034%3A32.00 
+[BEACON] [14:40:13] P904-CH%2035%3A34.00 
+[BEACON] [14:40:13] P904-CH%2036%3A34.00 
+[BEACON] [14:40:13] P904-CH%2037%3A34.00 
+[BEACON] [14:40:13] P904-CH%2038%3A34.00 
+[BEACON] [14:40:13] P904-CH%2039%3A32.00 
+[BEACON] [14:40:13] P904-CH%2040%3A33.00 
+[BEACON] [14:40:13] P904-CH%2041%3A33.00 
+[BEACON] [14:40:13] P904-SUM%20s%3D-1400473792%20chunks%3D41 
+[BEACON] [14:40:13] P904-HEAD%2037.00ms 
+[BEACON] [14:40:13] P904-BODY%2034.00ms 
+[BEACON] [14:40:13] P904-RATIO%201.09 
+[BEACON] [14:40:13] P904-TIER%20NO-TIER-UP%20(head%2Fbody%3D1.09) 
+[BEACON] [14:40:13] P904-DONE%20p904-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p906.html 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/assets/awebp-frame-exceeds-canvas.webp 200
+[BEACON] [14:40:19] P906-START%20p906-v1 
+[BEACON] [14:40:19] P906-ASSET%20awebp-frame-exceeds-canvas.webp%20canvas%3D32x32%20anmf%3D63x63 
+[BEACON] [14:40:19] P906-LOADERROR%20demuxer%20rejected%20the%20frame%20(clamp%20present) 
+[BEACON] [14:40:19] P906-DONE%20p906-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p907.html 200
+[BEACON] [14:40:23] P907-START%20p907-v1 
+[BEACON] [14:40:23] P907-FONT-Arial%20loaded%3Aloaded 
+[BEACON] [14:40:23] P907-FONT-Helvetica%20loaded%3Aloaded 
+[LOG][ERR] code 404, message File not found
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/src/poc/font.otf 404
+[BEACON] [14:40:23] P907-FONT-url%20fail%3ANetworkError 
+[BEACON] [14:40:23] P907-FONT-VALID%201 
+[BEACON] [14:40:23] P907-LOAD-CALLED%201 
+[BEACON] [14:40:23] P907-GETTER%201 
+[BEACON] [14:40:23] P907-DEL%201 
+[BEACON] [14:40:23] P907-FREE-POINT%20spraying%20now 
+[BEACON] [14:40:23] P907-SPRAY-A%20192x1024 
+[BEACON] [14:40:23] P907-SPRAY-B%20144x256 
+[BEACON] [14:40:24] P907-SPRAY-C%20160x256 
+[BEACON] [14:40:24] P907-SPRAY-D%20208x256 
+[BEACON] [14:40:24] P907-SPRAY-E%20224x256 
+[BEACON] [14:40:24] P907-SPRAY-F%20256x256 
+[BEACON] [14:40:24] P907-SPRAYED%20total%3D2304 
+[BEACON] [14:40:24] P907-RESOLVED%201 
+[BEACON] [14:40:24] P907-SCAN-60%20MISS%20over%202304 
+[BEACON] [14:40:24] P907-SCAN-400%20MISS%20over%202304 
+[BEACON] [14:40:25] P907-SCAN-1000%20MISS%20over%202304 
+[BEACON] [14:40:26] P907-SCAN-2000%20MISS%20over%202304 
+[BEACON] [14:40:26] P907-ALIVE%202000ms 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p908.html 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p904.html 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
