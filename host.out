@@ -1499,3 +1499,95 @@
 [LOG] 192.168.1.12 GET /document/en/ps5/ 200
 [DNS] ps5.np.playstation.net -> 192.168.1.12
 [DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/ 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html?pad=8192 200
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.12 GET /document/en/ps5/ 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html?pad=8192 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html?pad=8192&ctl=1 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html?pad=65536 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html?pad=1048576 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html?pad=8192&gc=1 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=8192 200
+[BEACON] [17:06:08] P910-START%20p910-v1 
+[BEACON] [17:06:08] P910-CONFIG%20pad%3D8192%20nested%3D100%20mode%3Dstack 
+[BEACON] [17:06:08] P910-HEAD-OK%20held%3D100x8192 
+[BEACON] [17:06:08] P910-BUILT%20Error 
+[BEACON] [17:06:08] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[BEACON] [17:06:09] P910-LEN%20len%3D819499 
+[BEACON] [17:06:09] P910-DONE%20p910-complete 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=65536 200
+[BEACON] [17:06:28] P910-START%20p910-v1 
+[BEACON] [17:06:28] P910-CONFIG%20pad%3D65536%20nested%3D100%20mode%3Dstack 
+[BEACON] [17:06:28] P910-HEAD-OK%20held%3D100x65536 
+[BEACON] [17:06:28] P910-BUILT%20Error 
+[BEACON] [17:06:28] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[BEACON] [17:06:28] P910-LEN%20len%3D6553899 
+[BEACON] [17:06:28] P910-DONE%20p910-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=8192&ctl=1 200
+[BEACON] [17:06:36] P910-START%20p910-v1 
+[BEACON] [17:06:37] P910-CONFIG%20pad%3D8192%20nested%3D100%20mode%3Dcontrol 
+[BEACON] [17:06:37] P910-HEAD-OK%20held%3D100x8192 
+[BEACON] [17:06:37] P910-BUILT%20Error 
+[BEACON] [17:06:37] P910-CTL-BEGIN%20joining%20display%20names%2C%20not%20touching%20.stack 
+[BEACON] [17:06:37] P910-CTL-OK%20len%3D3276800 
+[BEACON] [17:06:37] P910-DONE%20p910-control-complete 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=1048576 200
+[BEACON] [17:06:51] P910-START%20p910-v1 
+[BEACON] [17:06:51] P910-CONFIG%20pad%3D1048576%20nested%3D100%20mode%3Dstack 
+[BEACON] [17:06:51] P910-HEAD-OK%20held%3D100x1048576 
+[BEACON] [17:06:51] P910-BUILT%20Error 
+[BEACON] [17:06:51] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=1048576 200
+[BEACON] [17:07:19] P910-START%20p910-v1 
+[BEACON] [17:07:19] P910-CONFIG%20pad%3D1048576%20nested%3D100%20mode%3Dstack 
+[BEACON] [17:07:19] P910-HEAD-OK%20held%3D100x1048576 
+[BEACON] [17:07:19] P910-BUILT%20Error 
+[BEACON] [17:07:19] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=1048576 200
+[BEACON] [17:07:23] P910-START%20p910-v1 
+[BEACON] [17:07:23] P910-CONFIG%20pad%3D1048576%20nested%3D100%20mode%3Dstack 
+[BEACON] [17:07:23] P910-HEAD-OK%20held%3D100x1048576 
+[BEACON] [17:07:23] P910-BUILT%20Error 
+[BEACON] [17:07:23] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[DNS] manuals.playstation.net -> 192.168.1.12
+[DNS] ps5.np.playstation.net -> 192.168.1.12
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=1048576 200
+[BEACON] [17:07:50] P910-START%20p910-v1 
+[BEACON] [17:07:50] P910-CONFIG%20pad%3D1048576%20nested%3D100%20mode%3Dstack 
+[BEACON] [17:07:50] P910-HEAD-OK%20held%3D100x1048576 
+[BEACON] [17:07:50] P910-BUILT%20Error 
+[BEACON] [17:07:50] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=1048576 200
+[BEACON] [17:07:51] P910-START%20p910-v1 
+[BEACON] [17:07:51] P910-CONFIG%20pad%3D1048576%20nested%3D100%20mode%3Dstack 
+[BEACON] [17:07:51] P910-HEAD-OK%20held%3D100x1048576 
+[BEACON] [17:07:52] P910-BUILT%20Error 
+[BEACON] [17:07:52] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/ 200
+[LOG] 192.168.1.60 GET /document/en/ps5/probes/p910.html?pad=8192&gc=1 200
+[BEACON] [17:07:54] P910-START%20p910-v1 
+[BEACON] [17:07:54] P910-CONFIG%20pad%3D8192%20nested%3D100%20mode%3Dgc 
+[BEACON] [17:07:54] P910-HEAD-OK%20held%3D100x8192 
+[BEACON] [17:07:54] P910-BUILT%20Error 
+[BEACON] [17:07:54] P910-GC-BEGIN%20churning%20heap%20before%20the%20.stack%20read 
+[BEACON] [17:07:56] P910-GC-CHURNED%20rounds%3D4000 
+[BEACON] [17:07:56] P910-FAIL-BEGIN%20reading%20error.stack%20now 
+[BEACON] [17:07:56] P910-LEN%20len%3D819499 
+[BEACON] [17:07:56] P910-DONE%20p910-complete 
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p911.html?ceil=1 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p911.html?mb=104 200
+[LOG] 192.168.1.12 GET /document/en/ps5/probes/p910.html?pad=1048576&ctl=1 200
+[LOG] 192.168.1.12 GET /document/en/ps5/ 200
